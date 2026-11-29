@@ -1,0 +1,1903 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ff6b2e">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Mon Studio</title>
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIk1vbiBTdHVkaW8iLCAic2hvcnRfbmFtZSI6ICJNb24gU3R1ZGlvIiwgInN0YXJ0X3VybCI6ICIuIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiNmNmYzZWYiLCAidGhlbWVfY29sb3IiOiAiI2ZmNmIyZSIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQU1BQUFBREFDQUlBQUFEZHZ2dFFBQUFRMzBsRVFWUjRYdTJkQzVBVlpYYkgvMS8zZmN3TFptQkVuaVB5RUJFTVJoNnJBaXE2YnRnVlpSZFhhMWVpWW1WMUs3dnV1aUZiMmFSU3B0YXN1cHRIYlZLVkZDR3BSSmZkeEt5dW1PeXFnQXFyOFlFYVJpTW9pTHdWaFFGa21HR1l4MzExZCtyY093ejM5dTBMOTg1M0grZjJuRjkxVVhDcjZkdmQzN25uTytkOC96NnQ3UHRtUVJBR2l6SFkveWdJUkFCUWNpZUVRU01lU05CQ1BKQ2dSVUJtTUVFSG1jSUVMV1FLRTdRUUR5Um9JUjVJMENMZ1NCbEkwRUE4a0tDRnhFQ0NGdUtCQkMya2tDaG9JUjVJMEVKaUlFRUw4VUNDRnVLQkJDMENqcEpLb2pCNHhBTUpXa2dNSkdnaEhralFRZ3hJMENJQUNhSUZEY1FEQ1ZwVVlSRHRPRnBYekp4cW14QUN6Ty9uR2F3RWJZYUpVRTNWM2VVQ2lFWDZMOU9zanVpaUdqeFFJZzdEVUJmTXdJeXJWTXQwMVR5ZWJxNC9jWnoyTnJUdGMzYSs1ZXpmaG5nVWdSRHpDMVh4bFF2NG5xTGpJQkZWa3k0emJyeFhUWjJEUUpEdnFSWWI1K0FIOW90cm5QZitCMFlBQnQ5UVZjVlhMaXoydFJjSng0YmpHTmZkYm56cEhvUnFpM1RRcXNKeDdOZlcycyt0UnJTUHJkUGxPaGM0RGh3WVgvMitjZlZYcTJyTWk0cFN4alczcVZFdDFwb0h5SVpZK2lFajJaMkQzNWFJa2U4Wnl0WnpHblhKbGNZdEs1UCtHQXhIaXVYa21vaXJTYk9NRys4dDZzKzVpakd1V0dMTS9SSVNNWWJYd0RCWGRHQ2F4azEvaUdDWTRmMnFGTWFTYjlvNzMwQ2tCOHgrOC93OGtKVlFMUmVyS1pkVmFxaVlNbktNbWpHZktock00QmNEV2JhYXVRRG1FTXJZODhTWWRXM1MvZkFLV1BsNUlNTlE0NmZsZVUrSEZxTW5JVnpIYlNXSG1hVFZjUkN1UmZPNG9XVVorYUVhbTlFd3d1azh5aW9NNHVlQmxBSFR6TytXRGpFTWcyRXBpSjhCQ1ZVRnc4WFVWSkFvZURJUVFYTkJQSkNnQmI5Q1lyVXBxc3FLVXYwYkc4UURDVnJ3aklHRVhMQ0xnYmpLT2NwUDlEaWluN20vMWdnQk51eUUrL082Q1FnTUsvODVNa1E4MEduMnI4WjdEMlg4b0J5Zy9rSWt1c20yMHZOQ0MxajRGTVo5dVJMRHljOERzZXZTV3FrVTNyRmd4VE8rM1FHY09HMnV6eTJRT3FjU09JcTJpdDBpTDhRRERhQzhLbERKNFhLTldhVk1uR0RuZ1NRTEU3UVFEMVJkaUFlcU1pZ09xckpUTGk4OEs5R1ZpREpVRUdZdDBuVUFEdWdUeDZJL1hXZWtLcVFYSUFlVUxFYXpRZXBBcHdrMW9XR3kyNEJxeDhQcWhUazh3NEJzSUZEUFpnUXJqTVJBcDRrY1JlY09keDNJT2tWMW9NZ0pkeDBvZnJJUzQ1WXVadVdDZUtEVEtNTWpqVmRtY3Nzc3ZkQUV3bWdTcVN5U3hndGFNTk5FeTIvN3JEaEtVVnRtVGtHMGVDQkJDd21pMDNBVmZlaWZWbkxMdk1VT0t2ZGNCTHRDb2krQ2FNZEN6ejdZVnNZNEt3VWpEQ3ZpL24xNUtqUlNPemRPZDZmeDlST1E2RVVvTXd1elFibDkxODRDanB4OUdtWXRMZlZYUHp3TGlRVVM2OERMaTl5aUMyVmkrRXgwdnVkZVlQZFVhQ2dUVFpjaGVzaTlzeGxBb2dlUlREbUhNckg3NzlHeE5kOGpaNStHRFRUUHhmVnZGSGlkcDZ1SW5HSWdYM2dnQUU3TUxicFFDUThsUmk2RmhrckE2a1BpbE5zbUV0M0pMZk56WmNDTzVxdjk4RHdOT3lrVThRVytpWUd5UlJmSng4ZzkxRE9lQ28zVU0rZlplS3B2dkk3UW4wRG1keHFEcnlTeGk0RWtDeE8wNE9tQnBNNmJDM1llaUtXa2RURDJreTI2eUtYRThQeThJanNYakVoYTgyRXc1dU5OU3FHUmZyeGNDZzFsd3FncDFjNnFpSmtLUHcrVXo1QnlKOVNFYXphNkg3NVJDa2RlUkR5U0VlWTU4RlpvS0lPZTFJbjN1SzNOVTg1UjBNNE9jTkgzTU93Uzl6MzBpeUNFWnd4VUlDcUFwc3M5L2svYmVuVGtwOUFnTCtYZzVBNjNBWG5LT1FyYTJRS0NqUmc1cjhCTHFwNFlxRWdYeGhNbmI0V0dsMnlEQ25lZWNvNkNkcTdZTTBEbElWREVrS000RkM4RThpSHNRaUIvVEdGREMxNVBGa29oVWREQ0YwRjBMcHdFeGJDdU5ONk9laWcwa0VPMjRTbm5PTXZPVnNUOWpmUWNkS1pNUUF0MmM1aXZnK2pobDJMaU1yZENJOXlNcmgwSWRXUVlsakxRTUpYZTlPYXlOazg1UjY2ZEd5YWlaZ3hpWFJrSHNZRzZGaTJiNFExRFNXdnhvdWlXcjlIbUluNEtHMmNoMHA1cFFDWWwyMzE1eXpteWR5WkRHWU41YTBvNjNBN1lTVnA5N1lFOHNhTWt6OGhXYUZnOUJjZzVzbmUyUWNLUG9RZlBHS2g0VHNpYjdPUG5TbTF5eXprOEtQVnBTM2NPd1hmdzlFQkNMaGhtWVdYd3V3VlJqdk1wbmZhanhMQ3pueUhvZ2N5a2JNTWw4NkRsclVMeWlXeWhpRXEyOGlnNTdDeW9rTHRXZFJ6K0RRNysybDBIQ2pXaDdrS1lqZTZTajZmb3dneFRHZERWcFRXWFVDUXdETy9lVDJXQ2RDZHFBOU8rZ3hGenF1N201WW12WTZBVHJkaTd4dDF3bzJFc1pmTFpEVGNLRWwza0VvcDg5aW9pM1JrR1pBSGpseFRQZ1BoNUlIWmRXcE10d1lvVENCbEJjai91bmxFMXRNU1IzWENqc01hck9ZUWlORGxtR2xCS0UxSWtHRXBhWlRGVjBNTFhVNWdQWVRlRmlRY1N0UEM3Qi9Kc3VLRXZ1c2hmS0ZMOFZoNjhCR1cra0xTZXBUdEhkc09Ob29ndThoZUs1R3JsTWJqdUhPeG1NSDk0b0Z6ZE9iSWJiaFJMZEZHUVVDUzdsY2VndTNQd3N5Qy9GQkk5dTNOa045d29xZWdpbDFBa3U1V0hkT2NvSllPYjQzTzB4ZkNnT0RXbUhPUVFpaFN0enl1N09VeXlNRUVMbHBMV2t2cUlxb1VTU3VuU1dqSUtVbWlVRGlhblVUNzhYZ2Z5Ryt4aUlGOWtZYm02YzVpMTFHUFZSZW5hWWpBNWpmTGlDdytVcXp0SG1TbkhhVEQwUU53aVZtN253d3AyOWlOcHZLQ0hMNmF3b1FMSDk0VkpJVkhRUWp4UWRjRXVDT0tuaVpZZ09qY01OZEU4UFpBWVVTN1llU0NKZ1FRdGVIb2c0U3dNVHU1U0tud2hhUjA2c0p2QnhBTlZHZXdzU0dJZ1FRdUpnYW9MOFVDQ3YyQXBhUlZ5MTRFY3BWaTlkRmRpSUVFTGlZR3FDNG1CQkg4aFU1aWdSWUJWUkViUXF3NWtNVFVIcVFpNmlHK0QwRVk4a0tDRkJOSFZCYnNnMmhmUGhSVVgyMFozQjJKOTZHaWp2eXNGeDBIVCtRalhZOWdJbU1IaWZsdTFJeDRvaVdQanlBSHNhY1crZDNGa1B6cVBJaFpCdEpkTUowVzREc0VRR2tkaDFFUk1tb1dMcjhTNHFRaUd5ejc4L0R3UXV6YS9aWTZoVDM2R2R6YWdkUU1PNzBaZjhuMU5wa212bEZNS1JscDczbmlVVEtxN0E1OThTUHVIYW5IK1JGeitCWHp1Sm95ZVZEWXpFa2xyUHBRckJlczRpcGQranJlZlIvdW5NQUl3QXdqVlVKTnEyNFp0a2U5Sjd4eE51WTlCV3lEVVA2bTE3Y09uSCtMbHgzSFo5YmpoYm95ZmxzKzFGWU15LzhMT3daQ01nZUlSdlBva052NE03WWRwWWdyVmtybFlDWHFsUVRDTXB0RVlPWTVtcTlFVEVVaE9VbzZOb3graDZ6anQzM2tFMGI2a0pRWEo1cUk5Mkx3V1d6ZGg0VzM0dlc5ZzJNaHozWEMvTWZSaW9NTjc4WjgveE81VzhpWGhXaktPV0lUc1p1cHN6RnFFeWJNeGJncnFHcjNIT2RLRFl4L2p3RlpzZncyN3Q2RHZGQjBrVkVzUjkvUC9pbTB2NGV0L2dSbnpTMmtqL0dLZ1VsNHRQMXJYNDFlUG9LdWRSaDBPUlRhMXczRGxWM0RWTWt6K1hSam5xb3JWMU9PQ0diUmR1eHlmN2tMck9yejVhNHE0ZzJHeXhXTWZZL1czY2ROOVdIelAwS21GOHF4RWw0Ym5WbUg5YXBxdGdtR2FzQURNWGt6alBiandaY0xGdEMyNkhTODhpczFQMDdRWUNGSHc5RjgvcGZEbzkvK3lKRGthdjByMGtQRkF6L3dEMXEyaU1UWk1HdXdSWTNIckR6RDNSbDFUSFRFV1gzOEFjeGJqeVovZzRIWnliTUVRMlZNaWpoVS9Mb2tOTVlObkRGVHNSR3pkcXFUMWhPa1hISXRneGdJcy95SGw0ZG5FbzVSYmZiUWRoL2VnL1JDOXV3bUtiT0s4Q1pTdVh6QURFeStsV2MvRlJmT3c4akdzL1J1OCtkOVVhUXpYWWN1ek5DSGUvVmNadFlBaUlERlErWG5uZWF4YjNaOStSL3R3NWMyNHk4czN0TzNGbG5YWTlsdEt1T0lSc2hzS2lWS203R0RubS9TbkdVVHplTXhjaUN1V1VzeVVUbjBUdVp3Ulk3RHVuL29qNjdkK2c5RVhZc2w5NWIvaWN1SjNTV3ZiWGp6eEVNVTlxWm5yQ2kvcjZUaUM5ZjlNRVhIdlNUSVJ3K3hQN0FkS1FjcWd6MU5yNE8ySHFQYnorbHI4enJVVVAwMlluakZhUysrbmY2NWZUVWwrTUV5SGJabEp5VjJSWU5pbDFkY3hVQ3lDeHgra25Dc1k3cCs1c3VPU3Jadnc1Q05rRnNGdzBtNXNKR0kwM0tFYW1xckNkZlQzUkF3OUp5bFhkMnl5cEZBTjJkYi92WWdQMzhMUzcrTDZPek55cnFYM282Y1RMLzhISGMxSzRKYy9Rc3QwOGt4Rm85anp1eDYrTnFEWG42SnFUV29nbThkNlpFWURlVm5LZEdJUk5EVGgwcm1ZZFIwdW1Jbmg1MUhlRGxCZzFIV2NvcUwzWDhHdS84V0pObkl3b1JyYS84bEhjUEFEOTVHWGZSK2ZmSUI5MnloNGF2K1VKclU3ZnFRM1RIemhHVVFYZzg1amVQRlJDa2RTdlp0di9UT01hc2s0Ym5wZWxvaVJ2N242YTFpMEhHTW11NzgrWEllR0VSaDNFV1Z0SjQvUi9QWGFyMml0UGxnREkreVJjOVhVNC9ZSDhYZDNKa3VVTlJRTXpWK0d5WmNYNDZyWUJkSG5LcDFWTDV0K1J1dnFTaUVlbzFYUE9WL011SlF6ZVpsQnNkR1UyZmpqWDFCQ25tMDlMaHJQeDVKdjR3ZS94TndsNUptYzVFTDlsbWZ4N3cvMDE1WlN0RXpINTFmUVZ3UG83YUpneUtmNHQ1RDR1WnRwL0xZOFErKzh2Zm03R2NPMzdiZnV2T3lPaC9yRG5Ud1pPUmIzL0pTU3JQU2NhL3cwTEw3M3pBRSt2d0p2UFVOMTZxdVc0WVlWZVI3NEhFZ2hzWHlrMWh3VzNVNUNuN0ZUem54djUxRTg4ZkE1OGpLQWdwNjJmVFJQT2FBbDByRlRLSUZQUjZtMG5DdEVNZmh6cXpCMUxxYWNucXBxaDJIRkk2Z1pSdDdJdi9nM0Jrb3hkaXB0QXpnMm52MUhIRDlFUzFmeEdLYk93WjBQdSt2Rm4rekVTNy9BanMwNDFkNC9LeGttNm9iVGF1dDFkK0NTekxYU3BmZFRGV0R6MC8weDlkTi9pejk2TENrTFNYTFJ2R0piRHJzWXlOZFpXRGE5cDNCb2QzODl1bjQ0bGo5SWxqU0FGY2NMLzBicjZwRnVpcjdOcEVnb1JiU0hGdHZmZnhVTGx1R1dQeUY3R3VEV1A4WCtyYlRJcnhTRk95Y09uenVROGhGKzkwQXU2aHZ4dmNldzQxVnNYRU1lSlgwWjFZcmo1MzlPcSt1aEdzcnFiWXR5cUFITUFEa3F4OEVyVDVDdGZHdlZHZWxQZlNPKzhBZlkrQ2pKeXVZdFFVMURLYzJEbndkaUtHbk5mbVZTTWFsdG9HeDg5bUpTSHFiendxTmtQVlE1VE1vOFJyVmd4a0phK1RJRDVMUjJiaWI5aGhtZ0hmYThqYWQrZ3J2LytvejhZLzR0Vk9NdXRVUmFpYVExTDhwU2FUWE1qR1hPajdkVGJCUU0wUWxhRnE2K0RWOWVtU0V2akgwSG05Wmd3NytRWndyVlVJbHk1alZrTkNrTWd3cENaWUtYcE5XL2RhQ0NxR3VrWkR0Y1QwSE0vRnNvcTNlSlUwTzF1UEZiWkZYUlh2STAxeTZuSEY3ZzJpT3hMRTRvblZFdHVPdGhMUDRHM3QySUJiZm1OSXpyNzZCUWFlYlZKQ1dyQUJ6ZmxUSEVzckN6TTNvU3Z2ak5zKzFpbUVtNXFuQUcvMWFpZlFtL1NyVEVRSUlXUTZ3T1ZQV3dxd09KQnhLMEVBTVN0R0NtaVZiS1NjVHRyZzZ6K1h5dHkvSWpkczhwcTYrWGlwYlNvZXhzMkxiOTJSRS9Hb0F1ZGtlN0U0MnlzaDRxd2ljRjRadzJ3NGdkMkhXbU1ZOXdtdmorbmJTUXdtcXc2SUVWWmlnamtQamtnSFhzTUxQenFqQk9YMjk4MS90cVFGN0NCb2FGUkNBUjczdGpVOE5YN3VMbXJpdElwUFVWNjFTbkNyQnJzTWZPQXhHQllHejM5dWpXTnlzNFlLeUlmN3czOHZackROMFB6OFZVUXBsbTd5c2JqS2J6Z3BQSzF2bUxLVmI3c1o3bjF5SmhVZTg5ZnJEMFFHUkJCdUx4bm1jZWo3N2Z5dSttbFkvNFIzdTYxejVtbnp6QjAzcjRlcUJrZ21nNjhWanZocWNUQi9mWExyakJhR291MzdneHdPbnRqclMrSG5ubmRWZ0p4YmkzTUQ5SmF6clUxeExSSGUvRUR1d0tUcG9XbWpyVEhEWGFxQjkrN2xaaVZZcmoyTDNkZHNmeDJQNWQ4VDA3N0s2T3BMQ2Y0OHcxQU1QRjFFd1VFQWc1MFVoMHg3dXhEN1lpR0RMcUdueWNuVGw5UFU0czZ0aVdNZ0xKNTdLNVV5V0NNbVdvUURKY3N5eTdxNVA3VGRVaDJaOWFwYmVvNWcxN0QrUjJTS3I4ZWxmaExIRE53b1FxSVNBL2FFR0hhcHZDQkdiSUZDWm9JUjVJMEVJOGtLQUZNMG1yVUcySUJ4SzBrQmhJMEVJOGtLQ0ZlQ0JCQzZsRUMxcUlCeEswa0JoSTBFSThrS0FGYjBtcndCNlp3Z1F0WkFvVHRCQVBKR2doSGtqUVFncUpnaGJpZ1FRdEpBWVN0QkFQSkdnaEhralE0djhCd3Boa3cyQWlQTmNBQUFBQVNVVk9SSzVDWUlJPSIsICJzaXplcyI6ICIxOTJ4MTkyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIn1dfQ==">
+<style>
+:root {
+  --accent: #ff6b2e; --accent-2: #ffaa00; --bg: #f6f3ef; --card: #ffffff; --text: #1d1a17;
+  --muted: #7b736b; --line: #e7e1da; --danger: #d93a2b; --ok: #2e9e5b; --radius: 14px;
+  --shadow: 0 2px 10px rgba(0,0,0,.08);
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #151311; --card: #221f1c; --text: #f3eee9; --muted: #a39a90; --line: #35302b; --shadow: 0 2px 10px rgba(0,0,0,.4); }
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+body { padding-bottom: calc(70px + env(safe-area-inset-bottom)); }
+body.has-player { padding-bottom: calc(136px + env(safe-area-inset-bottom)); }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: var(--accent); }
+
+header.top { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px); padding: 12px 16px 8px; display: flex; align-items: center; gap: 8px; }
+header.top h1 { font-size: 22px; margin: 0; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+header.top .back { border: 0; background: none; font-size: 26px; padding: 0 6px 0 0; color: var(--accent); }
+main { padding: 0 16px 16px; max-width: 900px; margin: 0 auto; }
+
+nav.tabs { position: fixed; bottom: 0; left: 0; right: 0; z-index: 30; display: flex; background: var(--card);
+  border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
+nav.tabs a { flex: 1; text-align: center; padding: 8px 0 6px; font-size: 11px; color: var(--muted); text-decoration: none; }
+nav.tabs a .ic { display: block; font-size: 22px; line-height: 26px; }
+nav.tabs a.on { color: var(--accent); font-weight: 600; }
+
+.btn { border: 0; border-radius: 12px; padding: 10px 14px; background: color-mix(in srgb, var(--accent) 14%, transparent);
+  color: var(--accent); font-weight: 600; }
+.btn.primary { background: var(--accent); color: #fff; }
+.btn.danger { background: color-mix(in srgb, var(--danger) 14%, transparent); color: var(--danger); }
+.btn.ghost { background: none; }
+.btn:disabled { opacity: .45; }
+.btn.small { padding: 6px 10px; font-size: 14px; }
+.icon-btn { border: 0; background: none; font-size: 22px; padding: 4px 8px; color: var(--accent); }
+.row { display: flex; gap: 8px; align-items: center; }
+.row.wrap { flex-wrap: wrap; }
+.spacer { flex: 1; }
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
+.center { text-align: center; }
+
+.section { background: var(--card); border-radius: var(--radius); padding: 14px; margin: 12px 0; box-shadow: var(--shadow); }
+.section > h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 0 0 10px; }
+.field { width: 100%; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; background: var(--bg); }
+textarea.field { min-height: 70px; resize: vertical; }
+label.lbl { display: block; font-size: 13px; color: var(--muted); margin: 8px 0 4px; }
+
+.chips { display: flex; gap: 6px; overflow-x: auto; padding: 4px 0 8px; scrollbar-width: none; }
+.chips.wrap { flex-wrap: wrap; overflow: visible; }
+.chip { border: 0; border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 600; white-space: nowrap;
+  background: color-mix(in srgb, var(--muted) 16%, transparent); }
+.chip.on { background: var(--accent); color: #fff; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 14px; }
+.cover { position: relative; aspect-ratio: 5 / 8; border-radius: 12px; overflow: hidden;
+  background: linear-gradient(135deg, #ffb070, #ff6b9a); box-shadow: var(--shadow); }
+.cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cover .ph { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 30px; }
+.cover .acts { position: absolute; left: 6px; right: 6px; bottom: 6px; display: flex; justify-content: space-between; }
+.round { width: 36px; height: 36px; border-radius: 50%; border: 0; display: grid; place-items: center; font-size: 15px;
+  background: rgba(255,255,255,.85); color: #222; backdrop-filter: blur(6px); box-shadow: 0 1px 4px rgba(0,0,0,.2); }
+.list .item { display: flex; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.list .item .cover { width: 46px; flex: none; box-shadow: none; }
+.list .item .cover .ph { font-size: 14px; }
+.list .item .t { flex: 1; min-width: 0; }
+.list .item .t b { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.empty { text-align: center; padding: 50px 20px; color: var(--muted); }
+.empty .big { font-size: 46px; }
+
+.pix { image-rendering: pixelated; image-rendering: crisp-edges; background: #000; border-radius: 4px; display: block; }
+.icons-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); gap: 10px; }
+.icons-grid button { border: 0; padding: 4px; background: #000; border-radius: 8px; aspect-ratio: 1; }
+.icons-grid img { width: 100%; height: 100%; }
+
+.chapter { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); background: var(--card); }
+.chapter.dragging { opacity: .85; box-shadow: var(--shadow); position: relative; z-index: 5; }
+.chapter .handle { touch-action: none; font-size: 20px; color: var(--muted); padding: 6px 4px; cursor: grab; user-select: none; }
+.chapter .ico { border: 0; padding: 0; background: none; }
+.chapter .ico img, .chapter .ico .noicon { width: 36px; height: 36px; }
+.chapter .noicon { display: grid; place-items: center; border: 1px dashed var(--muted); border-radius: 6px; color: var(--muted); }
+.chapter .info { flex: 1; min-width: 0; }
+.chapter input { width: 100%; border: 0; background: none; padding: 2px 0; font-weight: 600; }
+.badge { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 6px; background: color-mix(in srgb, var(--accent-2) 25%, transparent); }
+
+.covers-edit { display: flex; gap: 16px; justify-content: center; }
+.covers-edit > div { width: 110px; text-align: center; }
+.covers-edit .cover { cursor: pointer; }
+.covers-edit .cover.back:not(.has) { background: color-mix(in srgb, var(--muted) 15%, transparent); }
+
+/* feuilles modales */
+.sheet-bg { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 50; display: flex; align-items: flex-end; justify-content: center; }
+.sheet { background: var(--bg); width: 100%; max-width: 640px; max-height: 92vh; border-radius: 18px 18px 0 0;
+  display: flex; flex-direction: column; animation: up .2s ease; padding-bottom: env(safe-area-inset-bottom); }
+@keyframes up { from { transform: translateY(40px); opacity: .5 } }
+.sheet .sh-head { display: flex; align-items: center; gap: 8px; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+.sheet .sh-head b { flex: 1; text-align: center; }
+.sheet .sh-body { overflow: auto; padding: 14px; }
+
+.busy { position: fixed; inset: 0; z-index: 80; background: rgba(0,0,0,.4); display: grid; place-items: center; }
+.busy > div { background: var(--card); border-radius: 16px; padding: 22px; max-width: 280px; text-align: center; }
+.spin { width: 28px; height: 28px; border: 3px solid var(--line); border-top-color: var(--accent); border-radius: 50%;
+  animation: rot 0.8s linear infinite; margin: 0 auto 10px; }
+@keyframes rot { to { transform: rotate(360deg) } }
+.toast { position: fixed; left: 50%; bottom: calc(150px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 90;
+  background: #222; color: #fff; padding: 10px 16px; border-radius: 12px; max-width: 90vw; font-size: 14px; box-shadow: var(--shadow); }
+
+/* mini-lecteur */
+.mini { position: fixed; left: 8px; right: 8px; bottom: calc(66px + env(safe-area-inset-bottom)); z-index: 29;
+  background: var(--card); border-radius: 14px; box-shadow: 0 4px 16px rgba(0,0,0,.18); display: flex; align-items: center;
+  gap: 10px; padding: 6px 10px; max-width: 640px; margin: 0 auto; }
+.mini .cover { width: 34px; flex: none; box-shadow: none; }
+.mini .cover .ph { font-size: 12px; }
+.mini .t { flex: 1; min-width: 0; font-size: 14px; }
+.mini .t b, .mini .t span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* recadrage */
+.crop-wrap { position: relative; width: 100%; height: 62vh; background: #000; overflow: hidden; touch-action: none; border-radius: 12px; }
+.crop-wrap canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+/* éditeur de pixels */
+.pe-canvas { width: 100%; max-width: 420px; aspect-ratio: 1; display: block; margin: 0 auto; touch-action: none; border-radius: 8px; }
+.tools { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+.tools button { width: 44px; height: 44px; border-radius: 10px; border: 0; font-size: 20px;
+  background: color-mix(in srgb, var(--muted) 14%, transparent); }
+.tools button.on { background: color-mix(in srgb, var(--accent) 30%, transparent); }
+.palette { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; }
+.palette button { aspect-ratio: 1; border-radius: 50%; border: 2px solid var(--line); }
+.palette button.on { border: 3px solid var(--accent); }
+.frames { display: flex; gap: 8px; overflow-x: auto; align-items: center; padding: 6px 0; }
+.frames canvas { width: 48px; height: 48px; border: 3px solid transparent; }
+.frames canvas.on { border-color: var(--accent); }
+
+</style>
+</head>
+<body>
+<div id="app"></div>
+<nav class="tabs">
+  <a href="#/library" data-r="library"><span class="ic">🎴</span>Bibliothèque</a>
+  <a href="#/cards" data-r="cards"><span class="ic">📶</span>Cartes</a>
+  <a href="#/icons" data-r="icons"><span class="ic">🎨</span>Icônes</a>
+  <a href="#/settings" data-r="settings"><span class="ic">⚙️</span>Réglages</a>
+</nav>
+<script>
+'use strict';
+/* =========================================================
+   Mon Studio (web) — gestionnaire de cartes Yoto
+   Cœur : utilitaires, stockage, authentification, API, zip, GIF
+   ========================================================= */
+
+// ---------- Utilitaires DOM ----------
+const $ = (sel, root = document) => root.querySelector(sel);
+function h(tag, attrs, ...kids) {
+  const el = document.createElement(tag);
+  if (attrs) for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
+    if (k === 'class') el.className = v;
+    else if (k === 'style' && typeof v === 'object') Object.assign(el.style, v);
+    else if (k.startsWith('on')) el.addEventListener(k.slice(2).toLowerCase(), v);
+    else if (k === 'html') el.innerHTML = v;
+    else if (v === true) el.setAttribute(k, '');
+    else el.setAttribute(k, v);
+  }
+  for (const k of kids.flat(Infinity)) {
+    if (k == null || k === false) continue;
+    el.append(k instanceof Node ? k : document.createTextNode(String(k)));
+  }
+  return el;
+}
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const uid = () => (crypto.randomUUID ? crypto.randomUUID() : Math.random().toString(36).slice(2) + Date.now().toString(36));
+
+function fmtDuration(s) {
+  s = Math.round(Number(s) || 0);
+  if (!s) return '';
+  if (s >= 3600) return `${Math.floor(s / 3600)} h ${String(Math.floor(s % 3600 / 60)).padStart(2, '0')} min`;
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+}
+function naturalCompare(a, b) { return a.localeCompare(b, 'fr', { numeric: true, sensitivity: 'base' }); }
+function cleanTitle(s) {
+  let t = s.replace(/_/g, ' ');
+  const stripped = t.replace(/^\s*\d{1,3}\s*[-–.)]?\s*/, '');
+  if (stripped.trim()) t = stripped;
+  return t.trim();
+}
+function baseName(path) { const n = path.split('/').pop(); const i = n.lastIndexOf('.'); return i > 0 ? n.slice(0, i) : n; }
+function extName(path) { const n = path.split('/').pop(); const i = n.lastIndexOf('.'); return i > 0 ? n.slice(i + 1).toLowerCase() : ''; }
+
+let toastTimer;
+function toast(msg, ms = 3200) {
+  document.querySelectorAll('.toast').forEach(t => t.remove());
+  const t = h('div', { class: 'toast' }, msg);
+  document.body.append(t);
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.remove(), ms);
+}
+function showError(e) {
+  console.error(e);
+  toast('⚠️ ' + (e && e.message ? e.message : String(e)), 5000);
+}
+
+let busyEl = null;
+function busy(msg) {
+  if (msg == null) { busyEl?.remove(); busyEl = null; return; }
+  if (!busyEl) { busyEl = h('div', { class: 'busy' }, h('div', null, h('div', { class: 'spin' }), h('div', { class: 'msg' }))); document.body.append(busyEl); }
+  busyEl.querySelector('.msg').textContent = msg;
+}
+
+/** Feuille modale. Renvoie { el, body, close }. */
+function sheet(title, { onClose, actions } = {}) {
+  const body = h('div', { class: 'sh-body' });
+  const bg = h('div', { class: 'sheet-bg' });
+  const close = () => { bg.remove(); onClose && onClose(); };
+  const head = h('div', { class: 'sh-head' },
+    h('button', { class: 'btn ghost small', onclick: close }, 'Fermer'),
+    h('b', null, title),
+    actions || h('span', { style: { width: '64px' } }));
+  const s = h('div', { class: 'sheet' }, head, body);
+  bg.append(s);
+  bg.addEventListener('click', e => { if (e.target === bg) close(); });
+  document.body.append(bg);
+  return { el: s, body, head, close };
+}
+
+function confirmBox(message, okLabel = 'Confirmer', danger = true) {
+  return new Promise(res => {
+    const s = sheet('Confirmation', { onClose: () => res(false) });
+    s.body.append(h('p', null, message),
+      h('div', { class: 'row' }, h('span', { class: 'spacer' }),
+        h('button', { class: 'btn ' + (danger ? 'danger' : 'primary'), onclick: () => { res(true); s.el.parentElement.remove(); } }, okLabel)));
+  });
+}
+
+function pickFiles(accept, multiple = true) {
+  return new Promise(res => {
+    const inp = h('input', { type: 'file', accept, multiple, style: { display: 'none' } });
+    inp.addEventListener('change', () => { res([...inp.files]); inp.remove(); });
+    document.body.append(inp);
+    inp.click();
+  });
+}
+
+// ---------- Stockage local (petites données) ----------
+const store = {
+  get(k, d) { try { const v = localStorage.getItem('ms.' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { if (v == null) localStorage.removeItem('ms.' + k); else localStorage.setItem('ms.' + k, JSON.stringify(v)); } catch (e) { console.warn(e); } }
+};
+
+// ---------- IndexedDB (brouillons et fichiers en attente) ----------
+const idb = (() => {
+  let dbp;
+  function open() {
+    dbp ??= new Promise((res, rej) => {
+      const r = indexedDB.open('monstudio', 1);
+      r.onupgradeneeded = () => { r.result.createObjectStore('drafts'); r.result.createObjectStore('blobs'); };
+      r.onsuccess = () => res(r.result);
+      r.onerror = () => rej(r.error);
+    });
+    return dbp;
+  }
+  async function tx(storeName, mode, fn) {
+    const db = await open();
+    return new Promise((res, rej) => {
+      const t = db.transaction(storeName, mode);
+      const req = fn(t.objectStore(storeName));
+      t.oncomplete = () => res(req && req.result);
+      t.onerror = () => rej(t.error);
+    });
+  }
+  return {
+    get: (s, k) => tx(s, 'readonly', st => st.get(k)),
+    put: (s, k, v) => tx(s, 'readwrite', st => st.put(v, k)),
+    del: (s, k) => tx(s, 'readwrite', st => st.delete(k)),
+    clear: s => tx(s, 'readwrite', st => st.clear()),
+  };
+})();
+
+async function putBlob(blob) { const k = uid(); await idb.put('blobs', k, blob); return k; }
+const getBlob = k => idb.get('blobs', k);
+const blobURLs = new Map();
+async function blobURL(k) {
+  if (!k) return null;
+  if (blobURLs.has(k)) return blobURLs.get(k);
+  const b = await getBlob(k);
+  if (!b) return null;
+  const u = URL.createObjectURL(b);
+  blobURLs.set(k, u);
+  return u;
+}
+
+// ---------- Authentification Yoto (OAuth 2 + PKCE) ----------
+const AUTH = {
+  scopes: 'openid profile offline_access user:content:manage family:library:view family:devices:view family:devices:control',
+  get redirectURI() { return location.origin + location.pathname; },
+  get clientId() { return store.get('clientId', ''); },
+  set clientId(v) { store.set('clientId', (v || '').trim()); },
+  get tokens() { return store.get('tokens', null); },
+  set tokens(v) { store.set('tokens', v); },
+  get loggedIn() { return !!(this.tokens && this.tokens.refresh_token); },
+  refreshing: null,
+
+  async login() {
+    if (!this.clientId) throw new Error("Renseigne d'abord ton Client ID dans les Réglages.");
+    const verifier = b64url(crypto.getRandomValues(new Uint8Array(32)));
+    const challenge = b64url(new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier))));
+    const state = b64url(crypto.getRandomValues(new Uint8Array(12)));
+    sessionStorage.setItem('pkce', JSON.stringify({ verifier, state }));
+    const p = new URLSearchParams({
+      audience: 'https://api.yotoplay.com', scope: this.scopes, response_type: 'code',
+      client_id: this.clientId, code_challenge: challenge, code_challenge_method: 'S256',
+      redirect_uri: this.redirectURI, state
+    });
+    location.assign('https://login.yotoplay.com/authorize?' + p);
+  },
+
+  /** À appeler au démarrage : termine la connexion si on revient de Yoto avec ?code=… */
+  async handleCallback() {
+    const q = new URLSearchParams(location.search);
+    if (q.get('error')) { history.replaceState(null, '', this.redirectURI + location.hash); throw new Error('Connexion refusée : ' + (q.get('error_description') || q.get('error'))); }
+    const code = q.get('code');
+    if (!code) return false;
+    const saved = JSON.parse(sessionStorage.getItem('pkce') || 'null');
+    history.replaceState(null, '', this.redirectURI + '#/library');
+    if (!saved || (q.get('state') && q.get('state') !== saved.state)) throw new Error('Retour de connexion invalide, réessaie.');
+    sessionStorage.removeItem('pkce');
+    await this.tokenRequest({ grant_type: 'authorization_code', client_id: this.clientId, code_verifier: saved.verifier, code, redirect_uri: this.redirectURI });
+    return true;
+  },
+
+  async tokenRequest(params) {
+    const r = await fetch('https://login.yotoplay.com/oauth/token', {
+      method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(params)
+    });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || !j.access_token) {
+      if ([400, 401, 403].includes(r.status)) this.logout();
+      throw new Error(`Connexion Yoto impossible (${r.status}) ${j.error_description || j.error || ''}`);
+    }
+    const old = this.tokens || {};
+    this.tokens = {
+      access_token: j.access_token,
+      refresh_token: j.refresh_token || old.refresh_token, // usage unique : toujours remplacer
+      expires_at: Date.now() + (j.expires_in ? j.expires_in * 1000 : jwtExp(j.access_token) - Date.now())
+    };
+  },
+
+  async accessToken(force = false) {
+    const t = this.tokens;
+    if (!t) throw new Error("Tu n'es pas connecté à Yoto.");
+    if (!force && t.expires_at - Date.now() > 60_000) return t.access_token;
+    // un seul rafraîchissement à la fois (les refresh tokens sont à usage unique)
+    this.refreshing ??= this.tokenRequest({ grant_type: 'refresh_token', client_id: this.clientId, refresh_token: t.refresh_token })
+      .finally(() => { this.refreshing = null; });
+    await this.refreshing;
+    return this.tokens.access_token;
+  },
+
+  logout() { this.tokens = null; }
+};
+function b64url(bytes) { let s = ''; bytes.forEach(b => s += String.fromCharCode(b)); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
+function jwtExp(jwt) {
+  try { return JSON.parse(atob(jwt.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))).exp * 1000; }
+  catch { return Date.now() + 3600_000; }
+}
+
+// ---------- API Yoto ----------
+const API = {
+  base: 'https://api.yotoplay.com/',
+
+  async send(path, opts = {}) {
+    let { method = 'GET', query, body, type, json = true, retry = true } = opts;
+    const url = new URL(path, this.base);
+    if (query) for (const [k, v] of Object.entries(query)) url.searchParams.set(k, v);
+    const headers = { Authorization: 'Bearer ' + await AUTH.accessToken(), Accept: 'application/json' };
+    if (body !== undefined && !(body instanceof Blob)) { body = JSON.stringify(body); headers['Content-Type'] = 'application/json'; }
+    else if (type) headers['Content-Type'] = type;
+    const r = await fetch(url, { method, headers, body });
+    if (r.status === 401 && retry) { await AUTH.accessToken(true); return this.send(path, { ...opts, retry: false }); }
+    if (!r.ok) {
+      const txt = await r.text().catch(() => '');
+      if (r.status === 401 || r.status === 403) throw new Error(`Accès refusé par Yoto (${r.status}). Reconnecte-toi dans les Réglages.`);
+      if (r.status === 404) throw new Error('Contenu introuvable (404).');
+      throw new Error(`Erreur Yoto ${r.status} : ${txt.slice(0, 160)}`);
+    }
+    if (!json) return r;
+    const t = await r.text();
+    return t ? JSON.parse(t) : null;
+  },
+
+  async myPlaylists() {
+    const j = await this.send('content/mine');
+    return (j.cards || []).filter(c => !c.deleted).map(toPlaylist);
+  },
+  async content(id, playable = false) {
+    const j = await this.send('content/' + encodeURIComponent(id), playable ? { query: { playable: 'true', signingType: 's3' } } : {});
+    return j.card || j;
+  },
+  async saveContent(body) { const j = await this.send('content', { method: 'POST', body }); return (j && j.card) || j; },
+  deleteContent(id) { return this.send('content/' + encodeURIComponent(id), { method: 'DELETE' }); },
+  async groups() { const j = await this.send('card/family/library/groups'); return Array.isArray(j) ? j : (j.groups || []); },
+  async userIcons() { return (await this.send('media/displayIcons/user/me')).displayIcons || []; },
+  async publicIcons() { return (await this.send('media/displayIcons/user/yoto')).displayIcons || []; },
+  async uploadIcon(blob, filename, autoConvert) {
+    const j = await this.send('media/displayIcons/user/me/upload', {
+      method: 'POST', query: { autoConvert: autoConvert ? 'true' : 'false', filename }, body: blob, type: blob.type || 'image/png'
+    });
+    if (!j || !j.displayIcon || !j.displayIcon.mediaId) throw new Error("Réponse d'icône inattendue");
+    return j.displayIcon;
+  },
+  async uploadCover(blob) {
+    const j = await this.send('media/coverImage/user/me/upload', {
+      method: 'POST', query: { autoconvert: 'true', coverType: 'default' }, body: blob, type: blob.type || 'image/jpeg'
+    });
+    const u = j && j.coverImage && j.coverImage.mediaUrl;
+    if (!u) throw new Error('Réponse de couverture inattendue');
+    return u;
+  },
+  async uploadAudio(blob, onStatus = () => {}) {
+    onStatus('préparation…');
+    const up = (await this.send('media/transcode/audio/uploadUrl')).upload;
+    if (!up || !up.uploadUrl) throw new Error("URL d'envoi absente");
+    onStatus('envoi…');
+    const put = await fetch(up.uploadUrl, { method: 'PUT', body: blob, headers: { 'Content-Type': blob.type || 'audio/mpeg' } });
+    if (!put.ok) throw new Error('Échec de l’envoi audio (' + put.status + ')');
+    onStatus('transcodage…');
+    for (let i = 0; i < 400; i++) {
+      await sleep(i < 20 ? 500 : 1500);
+      const t = await this.send(`media/upload/${up.uploadId}/transcoded`, { query: { loudnorm: 'false' } });
+      const tr = t && t.transcode;
+      if (tr && tr.transcodedSha256) {
+        const info = tr.transcodedInfo || {};
+        return { sha256: tr.transcodedSha256, duration: info.duration || 0, fileSize: info.fileSize || 0,
+                 channels: info.channels || 'stereo', format: info.format || 'aac' };
+      }
+    }
+    throw new Error('Le transcodage a pris trop de temps');
+  },
+  async devices() { return (await this.send('device-v2/devices/mine')).devices || []; },
+  /** Commandes des lecteurs (même format que MQTT) : card/start, card/pause, card/resume, card/stop, volume/set */
+  deviceCommand(id, cmd, body = {}) { return this.send(`device-v2/${encodeURIComponent(id)}/command/${cmd}`, { method: 'POST', body }); },
+  startCard(deviceId, cardId, chapterKey) {
+    const body = { uri: 'https://yoto.io/' + cardId, secondsIn: 0, anyButtonStop: false };
+    if (chapterKey) { body.chapterKey = chapterKey; body.trackKey = '01'; }
+    return this.deviceCommand(deviceId, 'card/start', body);
+  }
+};
+
+function toPlaylist(c) {
+  const m = c.metadata || {};
+  return {
+    cardId: c.cardId, title: c.title || 'Sans titre', description: m.description || '',
+    cover: (m.cover && m.cover.imageL) || null,
+    createdAt: c.createdAt ? Date.parse(c.createdAt) : 0, updatedAt: c.updatedAt ? Date.parse(c.updatedAt) : 0,
+    duration: (m.media && m.media.duration) || 0
+  };
+}
+
+// ---------- Enregistrement d'une playlist ----------
+/* Brouillon :
+   { cardId, title, description, coverURL, coverBlob (clé idb), backBlob, tags[], raw,
+     chapters: [{ id, title, iconRef, raw, localIcon (clé idb), tracks: [{ id, title, raw, pendingBlob, uploaded }] }] } */
+
+function draftFromCard(card) {
+  return {
+    cardId: card.cardId, title: card.title || '', description: (card.metadata && card.metadata.description) || '',
+    coverURL: card.metadata && card.metadata.cover && card.metadata.cover.imageL || null,
+    coverBlob: null, backBlob: null, tags: [], raw: card,
+    chapters: chaptersFromCard(card)
+  };
+}
+function chaptersFromCard(card) {
+  return ((card.content && card.content.chapters) || []).map(ch => ({
+    id: uid(), title: ch.title || 'Chapitre', iconRef: (ch.display && ch.display.icon16x16) || null, raw: ch,
+    tracks: (ch.tracks || []).map(t => ({ id: uid(), title: t.title || 'Piste', raw: t }))
+  }));
+}
+const chapterDuration = ch => ch.tracks.reduce((s, t) => s + ((t.uploaded && t.uploaded.duration) || (t.raw && t.raw.duration) || 0), 0);
+const chapterPending = ch => ch.tracks.some(t => t.pendingBlob && !t.uploaded);
+
+async function savePlaylist(d, onStatus, persist = async () => {}) {
+  // 1. icônes locales (import zip)
+  for (const [i, ch] of d.chapters.entries()) {
+    if (!ch.localIcon) continue;
+    onStatus(`Icône ${i + 1}…`);
+    const icon = await API.uploadIcon(await getBlob(ch.localIcon), 'chapitre-' + (i + 1), true);
+    ch.iconRef = 'yoto:#' + icon.mediaId;
+    ICONS.remember(icon);
+    ch.localIcon = null;
+    await persist(d);
+  }
+  // 2. audio
+  const pending = d.chapters.flatMap(c => c.tracks).filter(t => t.pendingBlob && !t.uploaded);
+  let n = 0;
+  for (const t of pending) {
+    n++;
+    const blob = await getBlob(t.pendingBlob);
+    if (!blob) throw new Error('Fichier audio introuvable : ' + t.title);
+    t.uploaded = await API.uploadAudio(blob, s => onStatus(`Audio ${n}/${pending.length} — ${t.title} : ${s}`));
+    await persist(d);
+  }
+  // 3. couverture
+  if (d.coverBlob) {
+    onStatus('Envoi de la couverture…');
+    d.coverURL = await API.uploadCover(await getBlob(d.coverBlob));
+    d.coverBlob = null;
+    await persist(d);
+  }
+  // 4. contenu
+  onStatus('Enregistrement chez Yoto…');
+  const card = await API.saveContent(buildBody(d));
+  if (!d.cardId) d.cardId = card && card.cardId;
+  // ménage
+  for (const t of d.chapters.flatMap(c => c.tracks)) if (t.uploaded && t.pendingBlob) { idb.del('blobs', t.pendingBlob); t.pendingBlob = null; }
+  return card;
+}
+
+function buildBody(d) {
+  const clone = o => o ? JSON.parse(JSON.stringify(o)) : {};
+  const body = {};
+  if (d.cardId) body.cardId = d.cardId;
+  body.title = d.title.trim() || 'Sans titre';
+  const metadata = clone(d.raw && d.raw.metadata);
+  metadata.description = d.description;
+  if (d.coverURL) metadata.cover = Object.assign(metadata.cover || {}, { imageL: d.coverURL });
+  const content = clone(d.raw && d.raw.content);
+  let totalDur = 0, totalSize = 0;
+  const chapters = [];
+  d.chapters.forEach((ch, i) => {
+    const c = clone(ch.raw);
+    c.key = String(chapters.length + 1).padStart(2, '0');
+    c.title = ch.title;
+    c.overlayLabel = String(chapters.length + 1);
+    const icon = ch.iconRef || (c.display && c.display.icon16x16);
+    if (icon) c.display = Object.assign(c.display || {}, { icon16x16: icon });
+    const tracks = [];
+    let chDur = 0;
+    ch.tracks.forEach(tr => {
+      const t = clone(tr.raw);
+      if (tr.uploaded) {
+        Object.assign(t, { trackUrl: 'yoto:#' + tr.uploaded.sha256, duration: tr.uploaded.duration, fileSize: tr.uploaded.fileSize,
+                           channels: tr.uploaded.channels, format: tr.uploaded.format, type: 'audio' });
+      } else if (tr.pendingBlob) return; // pas encore envoyé
+      t.key = String(tracks.length + 1).padStart(2, '0');
+      t.title = tr.title;
+      t.overlayLabel = c.overlayLabel;
+      if (icon && (ch.iconRef || !(t.display && t.display.icon16x16))) t.display = Object.assign(t.display || {}, { icon16x16: icon });
+      chDur += t.duration || 0;
+      totalSize += t.fileSize || 0;
+      tracks.push(t);
+    });
+    if (!tracks.length) return;
+    c.tracks = tracks;
+    if (chDur) c.duration = chDur;
+    totalDur += chDur;
+    chapters.push(c);
+  });
+  content.chapters = chapters;
+  metadata.media = Object.assign(metadata.media || {}, { duration: totalDur, fileSize: totalSize,
+    readableFileSize: Math.round(totalSize / 1024 / 1024 * 10) / 10 });
+  body.metadata = metadata;
+  body.content = content;
+  return body;
+}
+
+// ---------- Lecteur ZIP (stored + deflate), sans dépendance ----------
+async function readZip(file) {
+  const buf = new Uint8Array(await file.arrayBuffer());
+  const dv = new DataView(buf.buffer, buf.byteOffset, buf.byteLength);
+  let eocd = -1;
+  for (let i = buf.length - 22; i >= Math.max(0, buf.length - 22 - 65535); i--) {
+    if (dv.getUint32(i, true) === 0x06054b50) { eocd = i; break; }
+  }
+  if (eocd < 0) throw new Error('Archive zip invalide');
+  const count = dv.getUint16(eocd + 10, true);
+  let p = dv.getUint32(eocd + 16, true);
+  if (p === 0xFFFFFFFF) throw new Error('Archive ZIP64 non prise en charge');
+  const entries = [];
+  for (let i = 0; i < count; i++) {
+    if (dv.getUint32(p, true) !== 0x02014b50) throw new Error('Archive zip invalide');
+    const flags = dv.getUint16(p + 8, true), method = dv.getUint16(p + 10, true);
+    const csize = dv.getUint32(p + 20, true), usize = dv.getUint32(p + 24, true);
+    const nlen = dv.getUint16(p + 28, true), elen = dv.getUint16(p + 30, true), clen = dv.getUint16(p + 32, true);
+    const lho = dv.getUint32(p + 42, true);
+    const nameBytes = buf.subarray(p + 46, p + 46 + nlen);
+    const name = (flags & 0x800) ? new TextDecoder().decode(nameBytes) : decodeLegacyName(nameBytes);
+    if (flags & 1) throw new Error('Archive chiffrée non prise en charge');
+    entries.push({ name, method, csize, usize, lho });
+    p += 46 + nlen + elen + clen;
+  }
+  async function extract(e) {
+    const n = dv.getUint16(e.lho + 26, true), x = dv.getUint16(e.lho + 28, true);
+    const start = e.lho + 30 + n + x;
+    const data = buf.subarray(start, start + e.csize);
+    if (e.method === 0) return data;
+    if (e.method === 8) {
+      const ds = new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+      return new Uint8Array(await new Response(ds).arrayBuffer());
+    }
+    throw new Error('Compression non prise en charge (' + e.method + ')');
+  }
+  const files = entries.filter(e => !e.name.endsWith('/') && !e.name.includes('__MACOSX') && !e.name.split('/').pop().startsWith('.'));
+  return { files, extract };
+}
+function decodeLegacyName(bytes) {
+  try { return new TextDecoder('utf-8', { fatal: true }).decode(bytes); }
+  catch { return new TextDecoder('ibm866').decode(bytes); }
+}
+
+const AUDIO_EXT = ['mp3', 'm4a', 'm4b', 'aac', 'wav', 'aif', 'aiff', 'ogg', 'opus', 'flac', 'mp4'];
+const IMAGE_EXT = ['jpg', 'jpeg', 'png', 'gif', 'webp'];
+const MIME = { mp3: 'audio/mpeg', m4a: 'audio/mp4', m4b: 'audio/mp4', aac: 'audio/aac', wav: 'audio/wav', aif: 'audio/aiff', aiff: 'audio/aiff',
+  ogg: 'audio/ogg', opus: 'audio/ogg', flac: 'audio/flac', mp4: 'audio/mp4', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', gif: 'image/gif', webp: 'image/webp' };
+
+/** Transforme une archive zip en brouillon prêt à envoyer. */
+async function draftFromZip(file) {
+  const zip = await readZip(file);
+  const audio = zip.files.filter(f => AUDIO_EXT.includes(extName(f.name))).sort((a, b) => naturalCompare(a.name, b.name));
+  if (!audio.length) throw new Error('Aucun fichier audio dans ' + file.name);
+  const images = zip.files.filter(f => IMAGE_EXT.includes(extName(f.name)));
+  const audioBases = new Set(audio.map(a => baseName(a.name).toLowerCase()));
+  const blobOf = async e => new Blob([await zip.extract(e)], { type: MIME[extName(e.name)] || 'application/octet-stream' });
+  const d = { cardId: null, title: baseName(file.name), description: '', coverURL: null, coverBlob: null, backBlob: null, tags: [], raw: null, chapters: [] };
+  const coverNames = ['cover', 'couverture', 'front', 'folder', 'recto'];
+  const cover = images.find(i => coverNames.includes(baseName(i.name).toLowerCase())) || images.find(i => !audioBases.has(baseName(i.name).toLowerCase()));
+  if (cover) d.coverBlob = await putBlob(await toJpeg(await blobOf(cover)));
+  const back = images.find(i => ['back', 'dos', 'verso'].includes(baseName(i.name).toLowerCase()));
+  if (back) d.backBlob = await putBlob(await blobOf(back));
+  for (const a of audio) {
+    const title = cleanTitle(baseName(a.name));
+    const ch = { id: uid(), title, iconRef: null, raw: null, localIcon: null,
+      tracks: [{ id: uid(), title, raw: null, pendingBlob: await putBlob(await blobOf(a)) }] };
+    const ic = images.find(i => extName(i.name) === 'png' && baseName(i.name).toLowerCase() === baseName(a.name).toLowerCase());
+    if (ic) ch.localIcon = await putBlob(await blobOf(ic));
+    d.chapters.push(ch);
+  }
+  return d;
+}
+
+async function toJpeg(blob, maxSide = 1400) {
+  const img = await createImageBitmap(blob);
+  const k = Math.min(1, maxSide / Math.max(img.width, img.height));
+  const c = h('canvas', { width: Math.round(img.width * k), height: Math.round(img.height * k) });
+  c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+  return new Promise(r => c.toBlob(r, 'image/jpeg', 0.9));
+}
+
+// ---------- Encodeur GIF minimal (icônes animées 16×16) ----------
+function encodeGIF(frames, w, h, delaySec) {
+  // frames : tableaux de couleurs 0xRRGGBBAA (0 = transparent)
+  const colors = [0x000000]; // index 0 = transparent
+  const idxOf = new Map();
+  const indexed = frames.map(f => f.map(v => {
+    if ((v & 0xff) < 128) return 0;
+    const rgb = v >>> 8;
+    if (!idxOf.has(rgb)) { if (colors.length >= 256) return nearest(rgb); idxOf.set(rgb, colors.length); colors.push(rgb); }
+    return idxOf.get(rgb);
+  }));
+  function nearest(rgb) {
+    let best = 1, bd = Infinity;
+    for (let i = 1; i < colors.length; i++) {
+      const c = colors[i], d = ((c >> 16) - (rgb >> 16)) ** 2 + (((c >> 8) & 255) - ((rgb >> 8) & 255)) ** 2 + ((c & 255) - (rgb & 255)) ** 2;
+      if (d < bd) { bd = d; best = i; }
+    }
+    return best;
+  }
+  let bits = 1; while ((1 << bits) < colors.length) bits++;
+  bits = Math.max(bits, 2);
+  const tableSize = 1 << bits;
+  const out = [];
+  const w8 = b => out.push(b & 255), w16 = v => { w8(v); w8(v >> 8); };
+  'GIF89a'.split('').forEach(c => w8(c.charCodeAt(0)));
+  w16(w); w16(h); w8(0x80 | (bits - 1)); w8(0); w8(0);
+  for (let i = 0; i < tableSize; i++) { const c = colors[i] || 0; w8(c >> 16); w8(c >> 8); w8(c); }
+  if (frames.length > 1) { // boucle infinie
+    w8(0x21); w8(0xff); w8(11); 'NETSCAPE2.0'.split('').forEach(c => w8(c.charCodeAt(0))); w8(3); w8(1); w16(0); w8(0);
+  }
+  const delay = Math.max(2, Math.round(delaySec * 100));
+  for (const px of indexed) {
+    w8(0x21); w8(0xf9); w8(4); w8(0x09); w16(delay); w8(0); w8(0); // disposal 2 + transparence index 0
+    w8(0x2c); w16(0); w16(0); w16(w); w16(h); w8(0);
+    const data = lzw(px, bits);
+    w8(bits);
+    for (let i = 0; i < data.length; i += 255) { const chunk = data.slice(i, i + 255); w8(chunk.length); chunk.forEach(w8); }
+    w8(0);
+  }
+  w8(0x3b);
+  return new Uint8Array(out);
+}
+function lzw(pixels, minBits) {
+  const clear = 1 << minBits, eoi = clear + 1;
+  let size = minBits + 1, next = eoi + 1;
+  let dict = new Map();
+  const bytes = []; let cur = 0, curBits = 0;
+  const emit = code => { cur |= code << curBits; curBits += size; while (curBits >= 8) { bytes.push(cur & 255); cur >>>= 8; curBits -= 8; } };
+  emit(clear);
+  let prefix = pixels[0];
+  for (let i = 1; i < pixels.length; i++) {
+    const k = pixels[i];
+    const key = prefix * 4096 + k;
+    if (dict.has(key)) { prefix = dict.get(key); continue; }
+    emit(prefix);
+    if (next < 4096) {
+      dict.set(key, next++);
+      if (next > (1 << size) && size < 12) size++;
+    } else { emit(clear); dict = new Map(); size = minBits + 1; next = eoi + 1; }
+    prefix = k;
+  }
+  emit(prefix);
+  emit(eoi);
+  if (curBits > 0) bytes.push(cur & 255);
+  return bytes;
+}
+
+// ---------- Icônes (cache des URLs) ----------
+const ICONS = {
+  user: [], pub: [], urls: new Map(), loaded: false,
+  remember(icon) { if (icon.url) this.urls.set(icon.mediaId, icon.url); },
+  async load(force = false) {
+    if (this.loaded && !force) return;
+    const [u, p] = await Promise.allSettled([API.userIcons(), API.publicIcons()]);
+    if (u.status === 'fulfilled') this.user = u.value;
+    if (p.status === 'fulfilled') this.pub = p.value;
+    [...this.user, ...this.pub].forEach(i => this.remember(i));
+    this.loaded = true;
+  },
+  url(ref) {
+    if (!ref) return null;
+    if (/^https?:/.test(ref)) return ref;
+    return this.urls.get(ref.replace('yoto:#', '')) || null;
+  }
+};
+
+// export pour les tests (node)
+if (typeof module !== 'undefined') module.exports = { readZip, encodeGIF, buildBody, cleanTitle, naturalCompare, fmtDuration };
+
+</script>
+<script>
+/* =========================================================
+   Mon Studio (web) — écrans
+   ========================================================= */
+
+// ---------- État ----------
+const S = {
+  playlists: [], groups: [], devices: [], loading: false, loadedOnce: false,
+  sort: store.get('sort', 'updated'), view: store.get('view', 'grid'),
+  groupFilter: null, tagFilter: null, search: ''
+};
+const LOCAL = {
+  tags: store.get('tags', {}),          // cardId -> [étiquettes]
+  nfcLinks: store.get('nfcLinks', {}),  // cardId -> https://yoto.io/<cardId>?<jeton>
+  hidden: new Set(store.get('hiddenIcons', [])),
+  backs: store.get('backs', {}),        // cardId -> clé idb de l'image du dos
+  save() {
+    store.set('tags', this.tags); store.set('nfcLinks', this.nfcLinks);
+    store.set('hiddenIcons', [...this.hidden]); store.set('backs', this.backs);
+  },
+  get allTags() { return [...new Set(Object.values(this.tags).flat())].sort(naturalCompare); }
+};
+const playlistById = id => S.playlists.find(p => p.cardId === id);
+
+async function refreshLibrary() {
+  if (!AUTH.loggedIn) return;
+  S.loading = true;
+  try { S.playlists = await API.myPlaylists(); }
+  catch (e) { showError(e); }
+  finally { S.loading = false; S.loadedOnce = true; }
+  try { S.groups = await API.groups(); } catch { /* facultatif */ }
+}
+async function loadDevices() {
+  if (!AUTH.loggedIn) return;
+  try { S.devices = await API.devices(); } catch { /* facultatif */ }
+}
+
+// ---------- Composants ----------
+function coverEl(url, title, extraClass = '') {
+  const c = h('div', { class: 'cover ' + extraClass });
+  c.append(h('div', { class: 'ph' }, (title || '').slice(0, 2).toUpperCase()));
+  if (url) {
+    const img = h('img', { src: url, alt: '', loading: 'lazy' });
+    img.onerror = () => img.remove();
+    c.append(img);
+  }
+  return c;
+}
+function pixImg(url, size = 32) {
+  return url ? h('img', { class: 'pix', src: url, width: size, height: size, alt: '', loading: 'lazy' })
+             : h('div', { class: 'noicon', style: { width: size + 'px', height: size + 'px' } }, '＋');
+}
+function header(title, { back, right } = {}) {
+  return h('header', { class: 'top' },
+    back ? h('button', { class: 'back', onclick: () => history.length > 1 ? history.back() : go(back), 'aria-label': 'Retour' }, '‹') : null,
+    h('h1', null, title), right || null);
+}
+function go(hash) { location.hash = hash; }
+
+// ---------- Routeur ----------
+const app = () => $('#app');
+async function render() {
+  const [, route = 'library', arg] = (location.hash || '#/library').split('/');
+  document.querySelectorAll('nav.tabs a').forEach(a => a.classList.toggle('on', a.dataset.r === (route === 'edit' ? 'library' : route)));
+  const root = app();
+  root.replaceChildren();
+  try {
+    if (route === 'edit') await renderEditor(root, arg === 'new' ? null : decodeURIComponent(arg || ''));
+    else if (route === 'cards') renderCards(root);
+    else if (route === 'icons') renderIcons(root);
+    else if (route === 'settings') renderSettings(root);
+    else renderLibrary(root);
+  } catch (e) { showError(e); }
+  window.scrollTo(0, 0);
+}
+
+// =========================================================
+// Bibliothèque
+// =========================================================
+function visiblePlaylists() {
+  let list = [...S.playlists];
+  if (S.groupFilter) {
+    const g = S.groups.find(g => g.id === S.groupFilter);
+    const ids = new Set(((g && g.items) || []).map(i => i.contentId));
+    list = list.filter(p => ids.has(p.cardId));
+  }
+  if (S.tagFilter) list = list.filter(p => (LOCAL.tags[p.cardId] || []).includes(S.tagFilter));
+  const q = S.search.trim().toLowerCase();
+  if (q) list = list.filter(p => p.title.toLowerCase().includes(q) || p.description.toLowerCase().includes(q));
+  const sorts = {
+    updated: (a, b) => b.updatedAt - a.updatedAt, created: (a, b) => b.createdAt - a.createdAt,
+    title: (a, b) => naturalCompare(a.title, b.title), duration: (a, b) => b.duration - a.duration
+  };
+  return list.sort(sorts[S.sort] || sorts.updated);
+}
+
+function renderLibrary(root) {
+  const right = h('div', { class: 'row' },
+    h('button', { class: 'icon-btn', title: 'Affichage', onclick: () => { S.view = S.view === 'grid' ? 'list' : 'grid'; store.set('view', S.view); render(); } }, S.view === 'grid' ? '☰' : '▦'),
+    AUTH.loggedIn ? h('button', { class: 'icon-btn', title: 'Ajouter', onclick: addMenu }, '＋') : null);
+  root.append(header('Bibliothèque', { right }));
+  const main = h('main');
+  root.append(main);
+
+  if (!AUTH.loggedIn) {
+    main.append(h('div', { class: 'empty' }, h('div', { class: 'big' }, '🔑'),
+      h('p', null, 'Connecte ton compte Yoto pour voir tes playlists.'),
+      h('button', { class: 'btn primary', onclick: () => go('#/settings') }, 'Aller aux Réglages')));
+    return;
+  }
+  if (!S.loadedOnce) {
+    main.append(h('div', { class: 'empty' }, h('div', { class: 'spin' }), 'Chargement…'));
+    refreshLibrary().then(() => { if ((location.hash || '#/library').startsWith('#/library')) render(); });
+    return;
+  }
+
+  const search = h('input', { class: 'field', type: 'search', placeholder: 'Rechercher', value: S.search });
+  search.addEventListener('input', () => { S.search = search.value; drawItems(); });
+  const sort = h('select', { class: 'field', style: { width: 'auto' } },
+    [['updated', 'Modifiées récemment'], ['created', 'Créées récemment'], ['title', 'Titre (A→Z)'], ['duration', 'Durée']]
+      .map(([v, l]) => h('option', { value: v, selected: S.sort === v }, l)));
+  sort.addEventListener('change', () => { S.sort = sort.value; store.set('sort', S.sort); drawItems(); });
+  main.append(h('div', { class: 'row', style: { margin: '4px 0 8px' } }, search, sort));
+
+  const chips = h('div', { class: 'chips' });
+  const drawChips = () => {
+    chips.replaceChildren();
+    if (S.groupFilter || S.tagFilter) chips.append(h('button', { class: 'chip', onclick: () => { S.groupFilter = S.tagFilter = null; drawChips(); drawItems(); } }, '✕ Tout'));
+    S.groups.forEach(g => chips.append(h('button', { class: 'chip' + (S.groupFilter === g.id ? ' on' : ''),
+      onclick: () => { S.groupFilter = S.groupFilter === g.id ? null : g.id; drawChips(); drawItems(); } }, '📁 ' + (g.name || 'Groupe'))));
+    LOCAL.allTags.forEach(t => chips.append(h('button', { class: 'chip' + (S.tagFilter === t ? ' on' : ''),
+      onclick: () => { S.tagFilter = S.tagFilter === t ? null : t; drawChips(); drawItems(); } }, '# ' + t)));
+  };
+  drawChips();
+  main.append(chips);
+
+  const box = h('div');
+  main.append(box);
+  function drawItems() {
+    box.replaceChildren();
+    const list = visiblePlaylists();
+    if (!S.playlists.length) {
+      box.append(h('div', { class: 'empty' }, h('div', { class: 'big' }, '🎴'), h('p', null, 'Aucune playlist pour l’instant.'),
+        h('div', { class: 'row', style: { justifyContent: 'center' } },
+          h('button', { class: 'btn primary', onclick: () => go('#/edit/new') }, 'Nouvelle playlist'),
+          h('button', { class: 'btn', onclick: importZips }, 'Importer un zip'))));
+      return;
+    }
+    if (!list.length) { box.append(h('p', { class: 'muted center' }, 'Aucun résultat.')); return; }
+    if (S.view === 'grid') {
+      const g = h('div', { class: 'grid' });
+      list.forEach(p => {
+        const c = coverEl(p.cover, p.title);
+        c.addEventListener('click', () => go('#/edit/' + encodeURIComponent(p.cardId)));
+        c.append(h('div', { class: 'acts' },
+          h('button', { class: 'round', 'aria-label': 'Lire', onclick: e => { e.stopPropagation(); playChooser(p); } }, '▶'),
+          h('button', { class: 'round', 'aria-label': 'NFC', onclick: e => { e.stopPropagation(); writeCardFlow(p); } }, '📶')));
+        c.title = p.title;
+        g.append(c);
+      });
+      box.append(g);
+    } else {
+      const l = h('div', { class: 'list' });
+      list.forEach(p => {
+        const meta = [fmtDuration(p.duration), (LOCAL.tags[p.cardId] || []).join(', ')].filter(Boolean).join(' · ');
+        l.append(h('div', { class: 'item' },
+          coverEl(p.cover, p.title),
+          h('div', { class: 't', onclick: () => go('#/edit/' + encodeURIComponent(p.cardId)) }, h('b', null, p.title), h('span', { class: 'small muted' }, meta)),
+          h('button', { class: 'round', onclick: () => playChooser(p) }, '▶'),
+          h('button', { class: 'round', onclick: () => writeCardFlow(p) }, '📶')));
+      });
+      box.append(l);
+    }
+  }
+  drawItems();
+  const refreshBtn = h('p', { class: 'center' }, h('button', { class: 'btn ghost small', onclick: async () => { busy('Actualisation…'); await refreshLibrary(); busy(); render(); } }, '↻ Actualiser'));
+  main.append(refreshBtn);
+}
+
+function addMenu() {
+  const s = sheet('Ajouter');
+  s.body.append(
+    h('button', { class: 'btn primary', style: { width: '100%', marginBottom: '10px' }, onclick: () => { s.close(); go('#/edit/new'); } }, '＋ Nouvelle playlist'),
+    h('button', { class: 'btn', style: { width: '100%' }, onclick: () => { s.close(); importZips(); } }, '🗜️ Importer des archives zip…'),
+    h('p', { class: 'small muted' }, 'Chaque fichier audio devient un chapitre. Une image « cover » ou « couverture » devient la couverture, « dos » le dos, et un .png du même nom qu’un fichier audio devient son icône.'));
+}
+
+async function importZips() {
+  const files = await pickFiles('.zip,application/zip', true);
+  if (!files.length) return;
+  const s = sheet('Importer');
+  const rows = files.map(f => {
+    const st = h('div', { class: 'small muted' }, 'En attente');
+    const ic = h('span', null, '🗜️');
+    s.body.append(h('div', { class: 'row', style: { padding: '8px 0', borderBottom: '1px solid var(--line)' } }, ic, h('div', null, h('b', null, baseName(f.name)), st)));
+    return { f, st, ic };
+  });
+  const go2 = h('button', { class: 'btn primary', style: { width: '100%', marginTop: '14px' } }, `Importer ${files.length} archive${files.length > 1 ? 's' : ''}`);
+  s.body.append(go2);
+  go2.onclick = async () => {
+    go2.disabled = true;
+    for (const r of rows) {
+      try {
+        r.st.textContent = 'Lecture de l’archive…';
+        const d = await draftFromZip(r.f);
+        const card = await savePlaylist(d, msg => { r.st.textContent = msg; });
+        if (d.backBlob && card && card.cardId) { LOCAL.backs[card.cardId] = d.backBlob; LOCAL.save(); }
+        r.st.textContent = 'Créée ✓'; r.ic.textContent = '✅';
+      } catch (e) { r.st.textContent = e.message; r.ic.textContent = '⚠️'; }
+    }
+    go2.textContent = 'Terminé';
+    await refreshLibrary();
+    if ((location.hash || '#/library').startsWith('#/library')) render();
+  };
+}
+
+// ---------- Lire : téléphone ou lecteur Yoto ----------
+async function playChooser(p) {
+  const s = sheet(p.title);
+  s.body.append(h('button', { class: 'btn primary', style: { width: '100%' }, onclick: () => { s.close(); playOnPhone(p.cardId); } }, '📱 Écouter sur ce téléphone'));
+  const devBox = h('div', { style: { marginTop: '10px' } });
+  s.body.append(devBox);
+  const draw = () => {
+    devBox.replaceChildren();
+    S.devices.forEach(d => devBox.append(h('button', { class: 'btn', style: { width: '100%', marginTop: '8px' },
+      onclick: async () => { s.close(); try { await API.startCard(d.deviceId, p.cardId); toast('Lancé sur « ' + d.name + ' »'); } catch (e) { showError(e); } } },
+      `🔊 Lire sur « ${d.name} »${d.online ? '' : ' (hors ligne)'}`)));
+  };
+  draw();
+  if (!S.devices.length) { await loadDevices(); draw(); }
+}
+
+async function playOnPhone(cardId, start = 0) {
+  busy('Chargement…');
+  try { PLAYER.play(await API.content(cardId, true), start); }
+  catch (e) { showError(e); }
+  finally { busy(); }
+}
+
+// =========================================================
+// Lecteur du téléphone
+// =========================================================
+const PLAYER = {
+  audio: new Audio(), queue: [], index: 0, card: null,
+  get current() { return this.queue[this.index]; },
+  init() {
+    this.audio.preload = 'auto';
+    this.audio.addEventListener('ended', () => this.next());
+    this.audio.addEventListener('play', () => this.renderMini());
+    this.audio.addEventListener('pause', () => this.renderMini());
+    if ('mediaSession' in navigator) {
+      const ms = navigator.mediaSession;
+      ms.setActionHandler('play', () => this.audio.play());
+      ms.setActionHandler('pause', () => this.audio.pause());
+      ms.setActionHandler('nexttrack', () => this.next());
+      ms.setActionHandler('previoustrack', () => this.prev());
+      try { ms.setActionHandler('seekto', e => { this.audio.currentTime = e.seekTime; }); } catch { }
+    }
+  },
+  play(card, start = 0) {
+    const q = [];
+    for (const ch of (card.content && card.content.chapters) || []) {
+      const icon = ch.display && ch.display.icon16x16;
+      const tracks = ch.tracks || [];
+      for (const t of tracks) {
+        if (!t.trackUrl || !/^https?:/.test(t.trackUrl)) continue;
+        q.push({ title: tracks.length > 1 ? `${ch.title} — ${t.title}` : ch.title, url: t.trackUrl,
+                 chapterKey: ch.key, icon: icon && /^https?:/.test(icon) ? icon : null });
+      }
+    }
+    if (!q.length) { toast('Rien à lire dans cette playlist.'); return; }
+    this.card = { cardId: card.cardId, title: card.title || '', cover: card.metadata && card.metadata.cover && card.metadata.cover.imageL };
+    this.queue = q;
+    this.start(Math.min(start, q.length - 1));
+  },
+  start(i) {
+    this.index = i;
+    this.audio.src = this.queue[i].url;
+    this.audio.play().catch(showError);
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.metadata = new MediaMetadata({ title: this.queue[i].title, album: this.card.title,
+        artwork: this.card.cover ? [{ src: this.card.cover, sizes: '512x512' }] : [] });
+    }
+    this.renderMini();
+  },
+  toggle() { this.audio.paused ? this.audio.play() : this.audio.pause(); },
+  next() { if (this.index + 1 < this.queue.length) this.start(this.index + 1); else { this.audio.pause(); this.renderMini(); } },
+  prev() { if (this.audio.currentTime > 3 || this.index === 0) this.audio.currentTime = 0; else this.start(this.index - 1); },
+  stop() { this.audio.pause(); this.audio.removeAttribute('src'); this.queue = []; this.card = null; this.renderMini(); },
+  renderMini() {
+    document.querySelector('.mini')?.remove();
+    document.body.classList.toggle('has-player', !!this.card);
+    if (!this.card) return;
+    const cur = this.current;
+    const mini = h('div', { class: 'mini' },
+      coverEl(this.card.cover, this.card.title),
+      h('div', { class: 't', onclick: () => this.full() }, h('b', null, cur ? cur.title : ''), h('span', { class: 'muted small' }, this.card.title)),
+      h('button', { class: 'icon-btn', onclick: () => this.toggle() }, this.audio.paused ? '▶' : '⏸'),
+      h('button', { class: 'icon-btn', onclick: () => this.next() }, '⏭'));
+    document.body.append(mini);
+  },
+  full() {
+    const s = sheet(this.card.title);
+    const cur = this.current;
+    const time = h('div', { class: 'row small muted' }, h('span'), h('span', { class: 'spacer' }), h('span'));
+    const bar = h('input', { type: 'range', min: 0, max: 1, step: 0.1, value: 0, style: { width: '100%' } });
+    let dragging = false;
+    bar.addEventListener('input', () => { dragging = true; });
+    bar.addEventListener('change', () => { this.audio.currentTime = Number(bar.value); dragging = false; });
+    const tick = () => {
+      if (!document.body.contains(bar)) return;
+      if (!dragging) { bar.max = this.audio.duration || 1; bar.value = this.audio.currentTime; }
+      time.children[0].textContent = fmtDuration(this.audio.currentTime) || '0:00';
+      time.children[2].textContent = fmtDuration(this.audio.duration);
+      requestAnimationFrame(tick);
+    };
+    const playBtn = h('button', { class: 'icon-btn', style: { fontSize: '44px' }, onclick: () => { this.toggle(); setTimeout(() => playBtn.textContent = this.audio.paused ? '▶' : '⏸', 50); } }, this.audio.paused ? '▶' : '⏸');
+    s.body.append(
+      h('div', { style: { width: '150px', margin: '0 auto' } }, coverEl(this.card.cover, this.card.title)),
+      h('h3', { class: 'center' }, cur ? cur.title : ''), bar, time,
+      h('div', { class: 'row', style: { justifyContent: 'center', gap: '30px' } },
+        h('button', { class: 'icon-btn', style: { fontSize: '28px' }, onclick: () => { this.prev(); s.close(); this.full(); } }, '⏮'), playBtn,
+        h('button', { class: 'icon-btn', style: { fontSize: '28px' }, onclick: () => { this.next(); s.close(); this.full(); } }, '⏭')));
+    const list = h('div', { class: 'section' }, h('h2', null, 'Chapitres'));
+    this.queue.forEach((q, i) => list.append(h('div', { class: 'row', style: { padding: '6px 0', fontWeight: i === this.index ? 700 : 400, color: i === this.index ? 'var(--accent)' : '' },
+      onclick: () => { this.start(i); s.close(); this.full(); } }, q.icon ? pixImg(q.icon, 24) : null, q.title)));
+    s.body.append(list);
+    if (S.devices.length) {
+      const dev = h('div', { class: 'section' }, h('h2', null, 'Envoyer vers un lecteur Yoto'));
+      S.devices.forEach(d => dev.append(h('button', { class: 'btn', style: { width: '100%', marginBottom: '6px' }, onclick: async () => {
+        this.audio.pause();
+        try { await API.startCard(d.deviceId, this.card.cardId, cur && cur.chapterKey); toast('Lancé sur « ' + d.name + ' »'); } catch (e) { showError(e); }
+      } }, '🔊 ' + d.name)));
+      s.body.append(dev);
+    }
+    s.body.append(h('button', { class: 'btn danger', style: { width: '100%' }, onclick: () => { this.stop(); s.close(); } }, 'Arrêter la lecture'));
+    tick();
+  }
+};
+
+// =========================================================
+// NFC (Web NFC — Chrome sur Android)
+// =========================================================
+const NFC = {
+  get supported() { return 'NDEFReader' in window; },
+  ctrl: null,
+  cancel() { this.ctrl?.abort(); this.ctrl = null; },
+
+  /** Lit une carte. Renvoie { url, cardId } pour une carte Yoto, ou { other } / { blank: true }. */
+  read() {
+    return new Promise(async (resolve, reject) => {
+      this.cancel();
+      const ctrl = this.ctrl = new AbortController();
+      const r = new NDEFReader();
+      r.onreading = ev => {
+        ctrl.abort();
+        for (const rec of ev.message.records) {
+          if (rec.recordType === 'url' || rec.recordType === 'absolute-url') {
+            const url = new TextDecoder().decode(rec.data);
+            return resolve(parseYotoURL(url) || { other: url });
+          }
+          if (rec.recordType === 'text') return resolve({ other: new TextDecoder(rec.encoding || 'utf-8').decode(rec.data) });
+        }
+        resolve({ blank: true });
+      };
+      r.onreadingerror = () => { ctrl.abort(); resolve({ blank: true }); };
+      try { await r.scan({ signal: ctrl.signal }); }
+      catch (e) { reject(nfcError(e)); }
+    });
+  },
+
+  /** Écrit l'adresse. Sans `overwrite`, refuse une carte qui contient déjà quelque chose (erreur 'occupied'). */
+  async write(url, overwrite = false) {
+    this.cancel();
+    const ctrl = this.ctrl = new AbortController();
+    try {
+      await new NDEFReader().write({ records: [{ recordType: 'url', data: url }] }, { overwrite, signal: ctrl.signal });
+    } catch (e) {
+      if (e.name === 'NotAllowedError' && !overwrite && navigator.permissions) {
+        const p = await navigator.permissions.query({ name: 'nfc' }).catch(() => null);
+        if (p && p.state === 'granted') { const err = new Error('occupied'); err.occupied = true; throw err; }
+      }
+      throw nfcError(e);
+    } finally { this.ctrl = null; }
+  }
+};
+function parseYotoURL(s) {
+  try {
+    const u = new URL(s);
+    if (!/(^|\.)yoto\.io$/i.test(u.hostname)) return null;
+    const id = u.pathname.replace(/^\/+|\/+$/g, '');
+    return id ? { url: u.toString(), cardId: id } : null;
+  } catch { return null; }
+}
+function nfcError(e) {
+  if (e.name === 'AbortError') { const a = new Error('annulé'); a.cancelled = true; return a; }
+  if (e.name === 'NotAllowedError') return new Error("Autorise le NFC pour ce site (cadenas de la barre d'adresse › Autorisations) et vérifie que le NFC du téléphone est activé.");
+  if (e.name === 'NotSupportedError') return new Error("Ce téléphone ou ce navigateur ne gère pas le NFC. Utilise Chrome sur Android.");
+  if (e.name === 'NetworkError') return new Error('Carte retirée trop tôt ou non compatible. Réessaie en la laissant immobile.');
+  return e;
+}
+
+/** Fenêtre « approche la carte » pendant une opération NFC. */
+function nfcPrompt(text) {
+  const s = sheet('Carte NFC', { onClose: () => NFC.cancel() });
+  s.body.append(h('div', { class: 'empty' }, h('div', { class: 'big' }, '📶'), h('p', null, text),
+    h('p', { class: 'small muted' }, 'Pose la carte au dos du téléphone, près de l’appareil photo, et ne bouge plus.')));
+  return { close: () => { if (document.body.contains(s.el)) s.el.parentElement.remove(); } };
+}
+
+async function writeCardFlow(p, overwrite = false) {
+  if (!NFC.supported) { toast('Le NFC web ne marche que dans Chrome sur Android.'); return; }
+  const link = LOCAL.nfcLinks[p.cardId];
+  if (!link) return linkHelp(p);
+  const pr = nfcPrompt(`Approche une carte vierge pour y écrire « ${p.title} ».`);
+  try {
+    await NFC.write(link, overwrite);
+    pr.close();
+    toast('Carte écrite ✓');
+  } catch (e) {
+    pr.close();
+    if (e.cancelled) return;
+    if (e.occupied) {
+      if (await confirmBox('Cette carte contient déjà quelque chose. La remplacer par « ' + p.title + ' » ?', 'Remplacer')) writeCardFlow(p, true);
+      return;
+    }
+    showError(e);
+  }
+}
+
+function linkHelp(p) {
+  const s = sheet('Relier la playlist');
+  const status = h('p', { class: 'small' });
+  s.body.append(
+    h('p', null, 'Une carte Yoto contient une adresse signée par Yoto (yoto.io/…). Seule l’app Yoto officielle sait la créer. Il faut donc relier ', h('b', null, 'une fois'), ' cette playlist à une carte MYO dans l’app Yoto, puis la scanner ici. Ensuite tu pourras la recopier sur autant de cartes vierges que tu veux.'),
+    h('ol', null,
+      h('li', null, `Dans l’app Yoto : « ${p.title} » › ⋯ › Relier à une carte, avec ta carte « passeur ».`),
+      h('li', null, 'Reviens ici et scanne la carte passeur.'),
+      h('li', null, 'Touche ensuite 📶 sur la playlist et approche une carte vierge.')),
+    h('button', { class: 'btn primary', style: { width: '100%' }, onclick: async () => {
+      const r = await scanAndSave();
+      if (!r) return;
+      status.textContent = r.cardId === p.cardId ? 'Adresse enregistrée ✓ Tu peux maintenant écrire des cartes vierges.' : r.msg;
+    } }, '📶 Scanner la carte passeur'),
+    status);
+}
+
+/** Lit une carte et enregistre son adresse si c'est une de mes playlists. */
+async function scanAndSave() {
+  if (!NFC.supported) { toast('Le NFC web ne marche que dans Chrome sur Android.'); return null; }
+  const pr = nfcPrompt('Approche une carte Yoto.');
+  try {
+    const r = await NFC.read();
+    pr.close();
+    if (r.cardId) {
+      const p = playlistById(r.cardId);
+      if (!p) return { msg: 'Cette carte n’est pas une de tes playlists « Make Your Own ». Seules tes propres playlists peuvent être copiées.' };
+      LOCAL.nfcLinks[r.cardId] = r.url; LOCAL.save();
+      return { cardId: r.cardId, msg: `« ${p.title} » : adresse enregistrée ✓` };
+    }
+    if (r.other) return { msg: 'Pas une carte Yoto : ' + r.other };
+    return { msg: 'Carte vierge.' };
+  } catch (e) { pr.close(); if (!e.cancelled) showError(e); return null; }
+}
+
+// ---------- Onglet Cartes ----------
+function renderCards(root) {
+  root.append(header('Cartes NFC'));
+  const main = h('main');
+  root.append(main);
+  if (!NFC.supported) main.append(h('div', { class: 'section' }, h('p', { style: { color: 'var(--danger)' } },
+    '⚠️ Le NFC n’est pas disponible ici. Ouvre cette page dans Chrome sur un téléphone Android, avec le NFC activé.')));
+  const res = h('p', { class: 'small muted' });
+  main.append(h('div', { class: 'section' },
+    h('button', { class: 'btn primary', style: { width: '100%' }, onclick: async () => { const r = await scanAndSave(); if (r) { res.textContent = r.msg; draw(); } } }, '📶 Lire une carte'),
+    res,
+    h('p', { class: 'small muted' }, 'Scanne une carte déjà reliée par l’app Yoto pour enregistrer son adresse. Tu pourras ensuite la recopier sur des cartes vierges en un geste.')));
+  const listBox = h('div', { class: 'section' });
+  main.append(listBox);
+  function draw() {
+    const ids = Object.keys(LOCAL.nfcLinks);
+    listBox.replaceChildren(h('h2', null, `Playlists prêtes à copier (${ids.length})`));
+    if (!ids.length) listBox.append(h('p', { class: 'muted' }, 'Aucune pour l’instant.'));
+    const l = h('div', { class: 'list' });
+    ids.forEach(id => {
+      const p = playlistById(id);
+      l.append(h('div', { class: 'item' }, coverEl(p && p.cover, p ? p.title : '?'),
+        h('div', { class: 't' }, h('b', null, p ? p.title : 'Playlist inconnue'), h('span', { class: 'small muted' }, id)),
+        p ? h('button', { class: 'btn small', onclick: () => writeCardFlow(p) }, 'Écrire') : null,
+        h('button', { class: 'icon-btn', title: 'Oublier', onclick: async () => {
+          if (await confirmBox('Oublier l’adresse de cette carte ?', 'Oublier')) { delete LOCAL.nfcLinks[id]; LOCAL.save(); draw(); }
+        } }, '🗑')));
+    });
+    listBox.append(l);
+  }
+  draw();
+  main.append(h('div', { class: 'section' }, h('h2', null, 'Cartes vierges compatibles'),
+    h('p', { class: 'small' }, 'Utilise des cartes ', h('b', null, 'MIFARE Ultralight EV1'), ' (MF0UL11, 48 octets), comme les cartes Yoto d’origine. Android les formate automatiquement à la première écriture.'),
+    h('p', { class: 'small muted' }, 'Modifier une playlist met à jour toutes ses cartes : pas besoin de les réécrire.')));
+}
+
+// =========================================================
+// Éditeur de playlist
+// =========================================================
+async function renderEditor(root, cardId) {
+  const draftKey = cardId || 'new';
+  let d = null, dirty = false, baseline = '';
+  const saved = await idb.get('drafts', draftKey);
+
+  root.append(header(cardId ? 'Playlist' : 'Nouvelle playlist', { back: '#/library',
+    right: h('button', { class: 'btn primary small', onclick: () => save() }, 'Enregistrer') }));
+  const main = h('main');
+  root.append(main);
+
+  async function fetchFresh() {
+    if (!cardId) return { cardId: null, title: '', description: '', coverURL: null, coverBlob: null, backBlob: null, tags: [], raw: null, chapters: [] };
+    busy('Chargement…');
+    try {
+      const x = draftFromCard(await API.content(cardId));
+      x.tags = [...(LOCAL.tags[cardId] || [])];
+      x.backBlob = LOCAL.backs[cardId] || null;
+      return x;
+    } finally { busy(); }
+  }
+
+  if (saved && await confirmBox(`Des modifications non enregistrées du ${new Date(saved.savedAt || Date.now()).toLocaleString('fr-FR')} ont été retrouvées. Les reprendre ?`, 'Reprendre', false)) {
+    d = saved; dirty = true;
+  } else {
+    if (saved) await idb.del('drafts', draftKey);
+    try { d = await fetchFresh(); } catch (e) { showError(e); main.append(h('p', { class: 'muted' }, 'Impossible de charger la playlist.')); return; }
+  }
+  baseline = JSON.stringify(d);
+  if (!ICONS.loaded) ICONS.load().then(() => drawChapters()).catch(() => {});
+
+  let saveTimer;
+  function touch() {
+    if (JSON.stringify(d) === baseline) return;
+    dirty = true;
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(() => { d.savedAt = Date.now(); idb.put('drafts', draftKey, d); draftNote.hidden = false; }, 400);
+  }
+
+  // --- Images
+  const coverBox = h('div'), backBox = h('div');
+  async function drawImages() {
+    const cu = d.coverBlob ? await blobURL(d.coverBlob) : d.coverURL;
+    const bu = d.backBlob ? await blobURL(d.backBlob) : null;
+    const c = coverEl(cu, d.title); c.onclick = () => pickImage('cover');
+    const b = coverEl(bu, '', 'back' + (bu ? ' has' : '')); b.onclick = () => pickImage('back');
+    if (!bu) b.querySelector('.ph').textContent = '＋';
+    coverBox.replaceChildren(c, h('div', { class: 'small muted' }, 'Couverture'));
+    backBox.replaceChildren(b, h('div', { class: 'small muted' }, 'Dos'));
+  }
+  async function pickImage(which) {
+    const [f] = await pickFiles('image/*', false);
+    if (!f) return;
+    const out = await cropImage(f, 5 / 8);
+    if (!out) return;
+    const k = await putBlob(out);
+    if (which === 'cover') d.coverBlob = k; else d.backBlob = k;
+    touch(); drawImages();
+  }
+  main.append(h('div', { class: 'section' }, h('div', { class: 'covers-edit' }, coverBox, backBox),
+    h('p', { class: 'small muted center' }, 'Touche une image pour la changer et la recadrer. Le dos reste sur ce téléphone (pour l’impression).')));
+  drawImages();
+
+  // --- Infos
+  const title = h('input', { class: 'field', value: d.title, placeholder: 'Titre' });
+  title.addEventListener('input', () => { d.title = title.value; touch(); });
+  const desc = h('textarea', { class: 'field', placeholder: 'Description' }, d.description);
+  desc.addEventListener('input', () => { d.description = desc.value; touch(); });
+  main.append(h('div', { class: 'section' }, h('h2', null, 'Informations'), h('label', { class: 'lbl' }, 'Titre'), title, h('label', { class: 'lbl' }, 'Description'), desc));
+
+  // --- Étiquettes
+  const tagBox = h('div', { class: 'section' });
+  function drawTags() {
+    const input = h('input', { class: 'field', placeholder: 'Nouvelle étiquette' });
+    const add = () => { const t = input.value.trim(); if (t && !d.tags.includes(t)) { d.tags.push(t); touch(); drawTags(); } };
+    input.addEventListener('keydown', e => { if (e.key === 'Enter') add(); });
+    const sugg = LOCAL.allTags.filter(t => !d.tags.includes(t));
+    tagBox.replaceChildren(h('h2', null, 'Étiquettes'),
+      h('div', { class: 'chips wrap' }, d.tags.map(t => h('button', { class: 'chip on', onclick: () => { d.tags = d.tags.filter(x => x !== t); touch(); drawTags(); } }, t + ' ✕'))),
+      h('div', { class: 'row' }, input, h('button', { class: 'btn', onclick: add }, 'Ajouter')),
+      sugg.length ? h('div', { class: 'chips' }, sugg.map(t => h('button', { class: 'chip', onclick: () => { d.tags.push(t); touch(); drawTags(); } }, '+ ' + t))) : null);
+  }
+  drawTags();
+  main.append(tagBox);
+
+  // --- Chapitres
+  const chBox = h('div', { class: 'section' });
+  main.append(chBox);
+  function drawChapters() {
+    chBox.replaceChildren(h('h2', null, `Chapitres (${d.chapters.length})`));
+    if (!d.chapters.length) chBox.append(h('p', { class: 'muted' }, 'Aucun chapitre. Ajoute des fichiers audio ci-dessous.'));
+    const list = h('div');
+    d.chapters.forEach((ch, i) => {
+      const name = h('input', { value: ch.title, 'aria-label': 'Titre du chapitre' });
+      name.addEventListener('input', () => { ch.title = name.value; touch(); });
+      const meta = [chapterPending(ch) ? h('span', { class: 'badge' }, 'à envoyer') : null,
+        ch.tracks.length > 1 ? ch.tracks.length + ' pistes' : null, fmtDuration(chapterDuration(ch))].filter(Boolean);
+      const handle = h('span', { class: 'handle', title: 'Glisser pour déplacer' }, '⠿');
+      const row = h('div', { class: 'chapter' }, handle,
+        h('button', { class: 'ico', onclick: () => iconPicker(icon => { ch.iconRef = 'yoto:#' + icon.mediaId; ch.localIcon = null; touch(); drawChapters(); }) },
+          ch.localIcon ? h('div', { class: 'noicon', style: { width: '36px', height: '36px' } }, '🖼') : pixImg(ICONS.url(ch.iconRef), 36)),
+        h('div', { class: 'info' }, name, h('div', { class: 'small muted' }, meta.map((m, k) => [k ? ' · ' : '', m]))),
+        h('button', { class: 'icon-btn', title: 'Supprimer', onclick: async () => {
+          if (await confirmBox(`Supprimer le chapitre « ${ch.title} » ?`, 'Supprimer')) { d.chapters.splice(d.chapters.indexOf(ch), 1); touch(); drawChapters(); }
+        } }, '🗑'));
+      enableDrag(handle, row, list, i);
+      list.append(row);
+    });
+    chBox.append(list,
+      h('div', { class: 'row wrap', style: { marginTop: '12px' } },
+        h('button', { class: 'btn', onclick: addAudio }, '🎵 Ajouter des fichiers audio'),
+        h('button', { class: 'btn', onclick: mergeSheet }, '🔀 Fusionner des playlists')),
+      h('p', { class: 'small muted' }, 'Glisse ⠿ pour réordonner. Touche une icône pour la changer.'));
+  }
+  function enableDrag(handle, row, list, index) {
+    handle.addEventListener('pointerdown', e => {
+      e.preventDefault();
+      handle.setPointerCapture(e.pointerId);
+      const rows = [...list.children];
+      const startY = e.clientY;
+      const hgt = row.getBoundingClientRect().height;
+      let target = index;
+      row.classList.add('dragging');
+      const move = ev => {
+        const dy = ev.clientY - startY;
+        row.style.transform = `translateY(${dy}px)`;
+        target = Math.max(0, Math.min(rows.length - 1, index + Math.round(dy / hgt)));
+        rows.forEach((r, k) => {
+          if (r === row) return;
+          let shift = 0;
+          if (target > index && k > index && k <= target) shift = -hgt;
+          if (target < index && k < index && k >= target) shift = hgt;
+          r.style.transform = shift ? `translateY(${shift}px)` : '';
+        });
+      };
+      const up = () => {
+        handle.removeEventListener('pointermove', move);
+        handle.removeEventListener('pointerup', up);
+        handle.removeEventListener('pointercancel', up);
+        rows.forEach(r => { r.style.transform = ''; });
+        row.classList.remove('dragging');
+        if (target !== index) { const [m] = d.chapters.splice(index, 1); d.chapters.splice(target, 0, m); touch(); }
+        drawChapters();
+      };
+      handle.addEventListener('pointermove', move);
+      handle.addEventListener('pointerup', up);
+      handle.addEventListener('pointercancel', up);
+    });
+  }
+  async function addAudio() {
+    const files = (await pickFiles('audio/*,.mp3,.m4a,.wav,.flac,.ogg,.aac', true)).sort((a, b) => naturalCompare(a.name, b.name));
+    if (!files.length) return;
+    busy('Ajout des fichiers…');
+    try {
+      for (const f of files) {
+        const t = cleanTitle(baseName(f.name));
+        d.chapters.push({ id: uid(), title: t, iconRef: null, raw: null, tracks: [{ id: uid(), title: t, raw: null, pendingBlob: await putBlob(f) }] });
+      }
+    } finally { busy(); }
+    touch(); drawChapters();
+  }
+  function mergeSheet() {
+    const sel = [];
+    const btn = h('button', { class: 'btn primary small', disabled: true }, 'Ajouter');
+    const s = sheet('Fusionner', { actions: btn });
+    s.body.append(h('p', { class: 'small muted' }, 'Les chapitres des playlists choisies seront ajoutés à la suite, dans l’ordre de sélection.'));
+    const l = h('div', { class: 'list' });
+    S.playlists.filter(p => p.cardId !== d.cardId).forEach(p => {
+      const num = h('span', { class: 'badge' });
+      const it = h('div', { class: 'item', onclick: () => {
+        const k = sel.indexOf(p.cardId);
+        if (k >= 0) sel.splice(k, 1); else sel.push(p.cardId);
+        l.querySelectorAll('.badge').forEach(b => { const n = sel.indexOf(b.dataset.id); b.textContent = n >= 0 ? String(n + 1) : ''; });
+        btn.disabled = !sel.length; btn.textContent = `Ajouter (${sel.length})`;
+      } }, coverEl(p.cover, p.title), h('div', { class: 't' }, h('b', null, p.title)), num);
+      num.dataset.id = p.cardId;
+      l.append(it);
+    });
+    s.body.append(l);
+    btn.onclick = async () => {
+      s.close();
+      busy('Fusion…');
+      try { for (const id of sel) d.chapters.push(...chaptersFromCard(await API.content(id))); }
+      catch (e) { showError(e); }
+      finally { busy(); }
+      touch(); drawChapters();
+    };
+  }
+  drawChapters();
+
+  // --- Actions
+  const draftNote = h('p', { class: 'small muted center', hidden: !dirty }, '📝 Brouillon gardé sur ce téléphone. « Enregistrer » l’envoie chez Yoto.');
+  main.append(draftNote);
+  const acts = h('div', { class: 'section' }, h('h2', null, 'Actions'), h('div', { class: 'row wrap' },
+    cardId ? h('button', { class: 'btn', onclick: () => playChooser(playlistById(cardId) || { cardId, title: d.title }) }, '▶ Lire') : null,
+    cardId ? h('button', { class: 'btn', onclick: () => writeCardFlow(playlistById(cardId) || { cardId, title: d.title }) }, '📶 Écrire une carte') : null,
+    h('button', { class: 'btn', onclick: printSheet }, '🖨 Imprimer'),
+    dirty || saved ? h('button', { class: 'btn', onclick: async () => {
+      if (!await confirmBox('Annuler toutes les modifications non enregistrées ?', 'Annuler les modifications')) return;
+      await idb.del('drafts', draftKey); render();
+    } }, '↩︎ Annuler les modifs') : null,
+    cardId ? h('button', { class: 'btn danger', onclick: async () => {
+      if (!await confirmBox('Supprimer cette playlist chez Yoto ? Les cartes reliées ne joueront plus rien.', 'Supprimer')) return;
+      busy('Suppression…');
+      try {
+        await API.deleteContent(cardId);
+        await idb.del('drafts', draftKey);
+        delete LOCAL.tags[cardId]; delete LOCAL.nfcLinks[cardId]; delete LOCAL.backs[cardId]; LOCAL.save();
+        await refreshLibrary(); go('#/library');
+      } catch (e) { showError(e); } finally { busy(); }
+    } }, '🗑 Supprimer') : null));
+  main.append(acts);
+
+  async function save() {
+    if (!d.title.trim()) { toast('Donne un titre à la playlist.'); return; }
+    if (!d.chapters.length) { toast('Ajoute au moins un chapitre.'); return; }
+    busy('Préparation…');
+    try {
+      const card = await savePlaylist(d, busy, async x => { x.savedAt = Date.now(); await idb.put('drafts', draftKey, x); });
+      const id = d.cardId || (card && card.cardId);
+      if (id) {
+        if (d.tags.length) LOCAL.tags[id] = d.tags; else delete LOCAL.tags[id];
+        if (d.backBlob) LOCAL.backs[id] = d.backBlob;
+        LOCAL.save();
+      }
+      await idb.del('drafts', draftKey);
+      busy();
+      toast('Enregistré ✓');
+      await refreshLibrary();
+      if (!cardId && id) go('#/edit/' + encodeURIComponent(id)); else render();
+    } catch (e) { busy(); showError(e); }
+  }
+
+  async function printSheet() {
+    busy('Préparation…');
+    try {
+      const W = 638, H = 1016, G = 60;
+      const c = h('canvas', { width: W * 2 + G * 3, height: H + G * 2 });
+      const x = c.getContext('2d');
+      x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height);
+      const srcs = [d.coverBlob ? await getBlob(d.coverBlob) : d.coverURL, d.backBlob ? await getBlob(d.backBlob) : null];
+      for (let i = 0; i < 2; i++) {
+        const rx = G + i * (W + G), ry = G;
+        x.save(); x.beginPath(); x.roundRect(rx, ry, W, H, 36); x.clip();
+        let img = null;
+        try {
+          if (srcs[i] instanceof Blob) img = await createImageBitmap(srcs[i]);
+          else if (srcs[i]) img = await createImageBitmap(await (await fetch(srcs[i])).blob());
+        } catch { img = null; }
+        if (img) { const k = Math.max(W / img.width, H / img.height); const w = img.width * k, hh = img.height * k; x.drawImage(img, rx + (W - w) / 2, ry + (H - hh) / 2, w, hh); }
+        else { x.fillStyle = '#eee'; x.fillRect(rx, ry, W, H); }
+        x.restore();
+        x.strokeStyle = '#bbb'; x.lineWidth = 2; x.beginPath(); x.roundRect(rx, ry, W, H, 36); x.stroke();
+      }
+      const blob = await new Promise(r => c.toBlob(r, 'image/png'));
+      busy();
+      const url = URL.createObjectURL(blob);
+      const name = (d.title || 'carte') + ' – impression.png';
+      const s = sheet('Impression');
+      s.body.append(h('img', { src: url, style: { width: '100%', borderRadius: '8px' } }),
+        h('p', { class: 'small muted' }, 'Recto et verso au format carte Yoto (54 × 86 mm à 300 dpi). Imprime à 100 %, sans mise à l’échelle.'),
+        h('div', { class: 'row' },
+          h('a', { class: 'btn primary', href: url, download: name }, 'Télécharger'),
+          navigator.canShare && navigator.canShare({ files: [new File([blob], name, { type: 'image/png' })] })
+            ? h('button', { class: 'btn', onclick: () => navigator.share({ files: [new File([blob], name, { type: 'image/png' })] }).catch(() => {}) }, 'Partager') : null));
+    } catch (e) { busy(); showError(e); }
+  }
+}
+
+// ---------- Recadrage au doigt ----------
+function cropImage(file, aspect) {
+  return new Promise(async resolve => {
+    let img;
+    try { img = await createImageBitmap(file); } catch { toast('Image illisible.'); return resolve(null); }
+    let done = false;
+    const okBtn = h('button', { class: 'btn primary small' }, 'Valider');
+    const s = sheet('Recadrer', { actions: okBtn, onClose: () => { if (!done) resolve(null); } });
+    const wrap = h('div', { class: 'crop-wrap' });
+    const cv = h('canvas');
+    wrap.append(cv);
+    const zoom = h('input', { type: 'range', min: 1, max: 5, step: 0.01, value: 1, style: { width: '100%' } });
+    s.body.append(wrap, h('label', { class: 'lbl' }, 'Zoom'), zoom, h('p', { class: 'small muted' }, 'Glisse pour déplacer, pince ou utilise le curseur pour zoomer.'));
+    let scale = 1, ox = 0, oy = 0, frame = null, base = 1;
+    const dpr = window.devicePixelRatio || 1;
+    function layout() {
+      const r = wrap.getBoundingClientRect();
+      cv.width = r.width * dpr; cv.height = r.height * dpr;
+      const fw = Math.min(r.width - 40, (r.height - 40) * aspect);
+      frame = { w: fw, h: fw / aspect, x: (r.width - fw) / 2, y: (r.height - fw / aspect) / 2, W: r.width, H: r.height };
+      base = Math.max(frame.w / img.width, frame.h / img.height);
+      draw();
+    }
+    function draw() {
+      const x = cv.getContext('2d');
+      x.setTransform(dpr, 0, 0, dpr, 0, 0);
+      x.clearRect(0, 0, frame.W, frame.H);
+      const k = base * scale, w = img.width * k, hh = img.height * k;
+      x.drawImage(img, frame.W / 2 - w / 2 + ox, frame.H / 2 - hh / 2 + oy, w, hh);
+      x.fillStyle = 'rgba(0,0,0,.55)';
+      x.beginPath(); x.rect(0, 0, frame.W, frame.H); x.roundRect(frame.x, frame.y, frame.w, frame.h, 14); x.fill('evenodd');
+      x.strokeStyle = '#fff'; x.lineWidth = 2; x.beginPath(); x.roundRect(frame.x, frame.y, frame.w, frame.h, 14); x.stroke();
+    }
+    const pts = new Map();
+    let pinch0 = null;
+    wrap.addEventListener('pointerdown', e => { wrap.setPointerCapture(e.pointerId); pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); pinch0 = null; });
+    wrap.addEventListener('pointermove', e => {
+      if (!pts.has(e.pointerId)) return;
+      const prev = pts.get(e.pointerId);
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (pts.size === 1) { ox += e.clientX - prev.x; oy += e.clientY - prev.y; }
+      else if (pts.size === 2) {
+        const [a, b] = [...pts.values()];
+        const dist = Math.hypot(a.x - b.x, a.y - b.y);
+        if (!pinch0) pinch0 = { dist, scale };
+        scale = Math.max(1, Math.min(5, pinch0.scale * dist / pinch0.dist));
+        zoom.value = scale;
+      }
+      draw();
+    });
+    const end = e => { pts.delete(e.pointerId); pinch0 = null; };
+    wrap.addEventListener('pointerup', end);
+    wrap.addEventListener('pointercancel', end);
+    zoom.addEventListener('input', () => { scale = Number(zoom.value); draw(); });
+    okBtn.onclick = () => {
+      const outW = 1000, outH = Math.round(outW / aspect), f = outW / frame.w;
+      const c = h('canvas', { width: outW, height: outH });
+      const x = c.getContext('2d');
+      const k = base * scale, w = img.width * k, hh = img.height * k;
+      const ix = frame.W / 2 - w / 2 + ox - frame.x, iy = frame.H / 2 - hh / 2 + oy - frame.y;
+      x.drawImage(img, ix * f, iy * f, w * f, hh * f);
+      c.toBlob(b => { done = true; s.close(); resolve(b); }, 'image/jpeg', 0.9);
+    };
+    requestAnimationFrame(layout);
+  });
+}
+
+// =========================================================
+// Icônes
+// =========================================================
+function iconGrid(icons, onTap, { canHide = true } = {}) {
+  const g = h('div', { class: 'icons-grid' });
+  icons.filter(i => !LOCAL.hidden.has(i.mediaId)).forEach(icon => {
+    const b = h('button', { title: icon.title || '', onclick: () => onTap(icon) }, h('img', { class: 'pix', src: icon.url, alt: icon.title || '', loading: 'lazy' }));
+    if (canHide) {
+      let t;
+      b.addEventListener('pointerdown', () => { t = setTimeout(async () => {
+        t = null;
+        if (await confirmBox('Masquer cette icône ?', 'Masquer')) { LOCAL.hidden.add(icon.mediaId); LOCAL.save(); b.remove(); }
+      }, 650); });
+      ['pointerup', 'pointerleave', 'pointercancel'].forEach(ev => b.addEventListener(ev, () => { if (t) clearTimeout(t); }));
+      b.addEventListener('contextmenu', e => e.preventDefault());
+    }
+    g.append(b);
+  });
+  if (!g.children.length) return h('p', { class: 'muted center' }, 'Aucune icône.');
+  return g;
+}
+function iconFilter(list, q) {
+  q = q.trim().toLowerCase();
+  if (!q) return list;
+  return list.filter(i => (i.title || '').toLowerCase().includes(q) || (i.publicTags || []).some(t => t.toLowerCase().includes(q)));
+}
+
+/** Choisir une icône (mes icônes, Yoto, dessin, photo). */
+function iconPicker(onPick) {
+  const s = sheet('Icône');
+  let src = 'user';
+  const q = h('input', { class: 'field', type: 'search', placeholder: 'Rechercher (lune, chat…)' });
+  const seg = h('div', { class: 'chips' });
+  const box = h('div');
+  const pick = icon => { s.close(); onPick(icon); };
+  function draw() {
+    seg.replaceChildren(
+      h('button', { class: 'chip' + (src === 'user' ? ' on' : ''), onclick: () => { src = 'user'; draw(); } }, 'Mes icônes'),
+      h('button', { class: 'chip' + (src === 'pub' ? ' on' : ''), onclick: () => { src = 'pub'; draw(); } }, 'Yoto'),
+      h('button', { class: 'chip', onclick: () => { s.close(); pixelEditor({ onDone: i => i && onPick(i) }); } }, '✏️ Dessiner'),
+      h('button', { class: 'chip', onclick: fromPhoto }, '🖼 Photo'));
+    box.replaceChildren(ICONS.loaded ? iconGrid(iconFilter(src === 'user' ? ICONS.user : ICONS.pub, q.value), pick) : h('div', { class: 'spin' }));
+  }
+  async function fromPhoto() {
+    const [f] = await pickFiles('image/*', false);
+    if (!f) return;
+    busy('Envoi de l’icône…');
+    try {
+      const png = await new Promise(async r => { const b = await createImageBitmap(f); const c = h('canvas', { width: b.width, height: b.height }); c.getContext('2d').drawImage(b, 0, 0); c.toBlob(r, 'image/png'); });
+      const icon = await API.uploadIcon(png, 'photo-' + Date.now(), true);
+      ICONS.user.unshift(icon); ICONS.remember(icon);
+      busy(); pick(icon);
+    } catch (e) { busy(); showError(e); }
+  }
+  q.addEventListener('input', draw);
+  s.body.append(seg, q, h('div', { style: { height: '10px' } }), box);
+  draw();
+  if (!ICONS.loaded) ICONS.load().then(draw).catch(showError);
+}
+
+function renderIcons(root) {
+  root.append(header('Icônes', { right: h('button', { class: 'btn small', onclick: () => pixelEditor({ onDone: () => render() }) }, '✏️ Dessiner') }));
+  const main = h('main');
+  root.append(main);
+  if (!AUTH.loggedIn) { main.append(h('p', { class: 'muted' }, 'Connecte-toi dans les Réglages.')); return; }
+  let src = 'user';
+  const q = h('input', { class: 'field', type: 'search', placeholder: 'Rechercher' });
+  const seg = h('div', { class: 'chips' });
+  const box = h('div');
+  function draw() {
+    seg.replaceChildren(
+      h('button', { class: 'chip' + (src === 'user' ? ' on' : ''), onclick: () => { src = 'user'; draw(); } }, `Mes icônes (${ICONS.user.length})`),
+      h('button', { class: 'chip' + (src === 'pub' ? ' on' : ''), onclick: () => { src = 'pub'; draw(); } }, `Yoto (${ICONS.pub.length})`),
+      LOCAL.hidden.size ? h('button', { class: 'chip', onclick: () => { LOCAL.hidden.clear(); LOCAL.save(); draw(); } }, `Réafficher (${LOCAL.hidden.size})`) : null);
+    box.replaceChildren(ICONS.loaded
+      ? iconGrid(iconFilter(src === 'user' ? ICONS.user : ICONS.pub, q.value), icon => pixelEditor({ source: icon.url, onDone: () => draw() }))
+      : h('div', { class: 'spin' }));
+  }
+  q.addEventListener('input', draw);
+  main.append(seg, q, h('p', { class: 'small muted' }, 'Touche une icône pour en modifier une copie. Appui long pour la masquer.'), box);
+  draw();
+  if (!ICONS.loaded) ICONS.load().then(draw).catch(showError);
+}
+
+// ---------- Éditeur de pixels 16×16 ----------
+function pixelEditor({ source = null, onDone = () => {} } = {}) {
+  const N = 16;
+  let frames = [new Array(N * N).fill(0)], cur = 0, tool = 'pen', color = 0xFDD835FF, delay = 0.25, grid = true;
+  const undo = [];
+  const snapshot = () => { undo.push(frames.map(f => f.slice())); if (undo.length > 50) undo.shift(); };
+  const sendBtn = h('button', { class: 'btn primary small' }, 'Envoyer');
+  const s = sheet('Dessiner une icône', { actions: sendBtn });
+  const cv = h('canvas', { class: 'pe-canvas', width: 480, height: 480 });
+  const toolsBox = h('div', { class: 'tools' });
+  const pal = h('div', { class: 'palette' });
+  const framesBox = h('div', { class: 'frames' });
+  const preview = h('canvas', { class: 'pix', width: N, height: N, style: { width: '48px', height: '48px' } });
+  const speed = h('input', { type: 'range', min: 0.08, max: 1, step: 0.01, value: delay });
+  const name = h('input', { class: 'field', placeholder: 'Nom de l’icône (facultatif)' });
+  const picker = h('input', { type: 'color', value: '#fdd835', style: { width: '44px', height: '36px', border: 0, background: 'none' } });
+  const PALETTE = [0x000000FF, 0xFFFFFFFF, 0x9E9E9EFF, 0x5D4037FF, 0xE53935FF, 0xFB8C00FF, 0xFDD835FF, 0x7CB342FF,
+                   0x00897BFF, 0x29B6F6FF, 0x1E88E5FF, 0x3949ABFF, 0x8E24AAFF, 0xEC407AFF, 0xFFCCBCFF, 0xA1887FFF];
+  const css = v => `rgba(${v >>> 24},${(v >>> 16) & 255},${(v >>> 8) & 255},${(v & 255) / 255})`;
+  const hex = v => '#' + (v >>> 8).toString(16).padStart(6, '0');
+
+  function drawCanvas() {
+    const x = cv.getContext('2d'), c = cv.width / N;
+    for (let y = 0; y < N; y++) for (let xx = 0; xx < N; xx++) {
+      x.fillStyle = (xx + y) % 2 ? '#bfbfbf' : '#d9d9d9'; x.fillRect(xx * c, y * c, c, c);
+      const v = frames[cur][y * N + xx];
+      if (v & 255) { x.fillStyle = css(v); x.fillRect(xx * c, y * c, c, c); }
+    }
+    if (grid) {
+      x.strokeStyle = 'rgba(0,0,0,.15)'; x.lineWidth = 1; x.beginPath();
+      for (let i = 0; i <= N; i++) { x.moveTo(i * c + .5, 0); x.lineTo(i * c + .5, cv.height); x.moveTo(0, i * c + .5); x.lineTo(cv.width, i * c + .5); }
+      x.stroke();
+    }
+    drawFrames();
+  }
+  function frameCanvas(f, cls) {
+    const c = h('canvas', { class: 'pix ' + (cls || ''), width: N, height: N });
+    c.getContext('2d').putImageData(toImageData(f), 0, 0);
+    return c;
+  }
+  function toImageData(f) {
+    const id = new ImageData(N, N);
+    f.forEach((v, i) => { id.data[i * 4] = v >>> 24; id.data[i * 4 + 1] = (v >>> 16) & 255; id.data[i * 4 + 2] = (v >>> 8) & 255; id.data[i * 4 + 3] = v & 255; });
+    return id;
+  }
+  function drawFrames() {
+    framesBox.replaceChildren(...frames.map((f, i) => { const c = frameCanvas(f, i === cur ? 'on' : ''); c.onclick = () => { cur = i; drawCanvas(); }; return c; }),
+      h('button', { class: 'btn small', onclick: () => { snapshot(); frames.splice(cur + 1, 0, frames[cur].slice()); cur++; drawCanvas(); } }, '＋ Dupliquer'),
+      frames.length > 1 ? h('button', { class: 'btn small danger', onclick: () => { snapshot(); frames.splice(cur, 1); cur = Math.max(0, cur - 1); drawCanvas(); } }, '－') : null);
+  }
+  function drawTools() {
+    const T = [['pen', '✏️', 'Crayon'], ['eraser', '🧽', 'Gomme'], ['fill', '🪣', 'Pot de peinture'], ['pick', '💧', 'Pipette']];
+    toolsBox.replaceChildren(...T.map(([k, ic, l]) => h('button', { class: tool === k ? 'on' : '', title: l, onclick: () => { tool = k; drawTools(); } }, ic)),
+      h('button', { title: 'Annuler', onclick: () => { const u = undo.pop(); if (u) { frames = u; cur = Math.min(cur, frames.length - 1); drawCanvas(); } } }, '↩︎'),
+      h('button', { class: grid ? 'on' : '', title: 'Grille', onclick: () => { grid = !grid; drawTools(); drawCanvas(); } }, '#'),
+      h('button', { title: 'Effacer', onclick: () => { snapshot(); frames[cur].fill(0); drawCanvas(); } }, '🗑'));
+  }
+  function drawPalette() {
+    pal.replaceChildren(...PALETTE.map(v => h('button', { class: v === color ? 'on' : '', style: { background: css(v) },
+      onclick: () => { color = v; picker.value = hex(v); if (tool !== 'fill') tool = 'pen'; drawPalette(); drawTools(); } })));
+  }
+  picker.addEventListener('input', () => { color = (parseInt(picker.value.slice(1), 16) << 8 | 0xFF) >>> 0; drawPalette(); });
+  function cellAt(e) {
+    const r = cv.getBoundingClientRect();
+    const x = Math.floor((e.clientX - r.left) / r.width * N), y = Math.floor((e.clientY - r.top) / r.height * N);
+    return x >= 0 && x < N && y >= 0 && y < N ? y * N + x : -1;
+  }
+  function apply(i) {
+    const f = frames[cur];
+    if (tool === 'pen') f[i] = color;
+    else if (tool === 'eraser') f[i] = 0;
+    else if (tool === 'pick') { if (f[i] & 255) { color = f[i]; picker.value = hex(color); tool = 'pen'; drawPalette(); drawTools(); } }
+    else if (tool === 'fill') {
+      const target = f[i]; if (target === color) return;
+      const st = [i];
+      while (st.length) {
+        const k = st.pop(); if (f[k] !== target) continue;
+        f[k] = color; const x = k % N, y = (k / N) | 0;
+        if (x > 0) st.push(k - 1); if (x < N - 1) st.push(k + 1); if (y > 0) st.push(k - N); if (y < N - 1) st.push(k + N);
+      }
+    }
+    drawCanvas();
+  }
+  let drawing = false;
+  cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); const i = cellAt(e); if (i < 0) return; snapshot(); drawing = true; apply(i); });
+  cv.addEventListener('pointermove', e => { if (!drawing || tool === 'fill' || tool === 'pick') return; const i = cellAt(e); if (i >= 0) apply(i); });
+  cv.addEventListener('pointerup', () => { drawing = false; });
+  cv.addEventListener('pointercancel', () => { drawing = false; });
+  speed.addEventListener('input', () => { delay = Number(speed.value); });
+
+  let anim = 0, last = 0;
+  (function loop(t) {
+    if (!document.body.contains(preview)) return;
+    if (t - last > delay * 1000) { last = t; anim = (anim + 1) % frames.length; preview.getContext('2d').putImageData(toImageData(frames[anim]), 0, 0); }
+    requestAnimationFrame(loop);
+  })(0);
+
+  s.body.append(cv, toolsBox, pal, h('div', { class: 'row', style: { marginTop: '10px' } }, h('span', { class: 'small' }, 'Couleur perso'), picker),
+    h('div', { class: 'section' }, h('h2', null, 'Animation'), framesBox,
+      h('div', { class: 'row' }, h('span', { class: 'small' }, 'Aperçu'), preview, h('span', { class: 'small' }, 'Vitesse'), speed)),
+    name);
+
+  sendBtn.onclick = async () => {
+    if (frames.every(f => f.every(v => !(v & 255)))) { toast('L’icône est vide.'); return; }
+    busy('Envoi de l’icône…');
+    try {
+      let blob;
+      if (frames.length === 1) {
+        const c = frameCanvas(frames[0]);
+        blob = await new Promise(r => c.toBlob(r, 'image/png'));
+      } else {
+        blob = new Blob([encodeGIF(frames, N, N, delay)], { type: 'image/gif' });
+      }
+      const icon = await API.uploadIcon(blob, name.value.trim() || 'dessin-' + Date.now(), false);
+      ICONS.user.unshift(icon); ICONS.remember(icon);
+      busy(); s.close(); toast('Icône envoyée ✓'); onDone(icon);
+    } catch (e) { busy(); showError(e); }
+  };
+
+  drawTools(); drawPalette(); drawCanvas();
+
+  // Copie d'une icône existante (y compris la 1re image d'un GIF)
+  if (source) (async () => {
+    try {
+      const b = await createImageBitmap(await (await fetch(source)).blob());
+      const c = h('canvas', { width: N, height: N });
+      const x = c.getContext('2d'); x.imageSmoothingEnabled = false; x.drawImage(b, 0, 0, N, N);
+      const px = x.getImageData(0, 0, N, N).data;
+      frames = [Array.from({ length: N * N }, (_, i) => ((px[i * 4] << 24) | (px[i * 4 + 1] << 16) | (px[i * 4 + 2] << 8) | px[i * 4 + 3]) >>> 0)];
+      cur = 0; drawCanvas();
+    } catch { toast('Impossible de copier cette icône.'); }
+  })();
+}
+
+// =========================================================
+// Réglages
+// =========================================================
+function renderSettings(root) {
+  root.append(header('Réglages'));
+  const main = h('main');
+  root.append(main);
+  const acc = h('div', { class: 'section' }, h('h2', null, 'Compte Yoto'));
+  if (AUTH.loggedIn) {
+    acc.append(h('p', { style: { color: 'var(--ok)' } }, '✓ Connecté à Yoto'),
+      h('button', { class: 'btn danger', onclick: () => { AUTH.logout(); S.playlists = []; S.loadedOnce = false; render(); } }, 'Se déconnecter'));
+  } else {
+    const cid = h('input', { class: 'field', value: AUTH.clientId, placeholder: 'Client ID Yoto', autocapitalize: 'off', spellcheck: 'false' });
+    acc.append(h('label', { class: 'lbl' }, 'Client ID'), cid,
+      h('button', { class: 'btn primary', style: { width: '100%', marginTop: '10px' }, onclick: () => {
+        AUTH.clientId = cid.value;
+        AUTH.login().catch(showError);
+      } }, 'Se connecter avec Yoto'),
+      h('p', { class: 'small muted' }, 'La connexion se renouvelle toute seule tant que tu utilises l’app.'));
+  }
+  main.append(acc);
+
+  if (!AUTH.loggedIn) {
+    const uri = AUTH.redirectURI;
+    main.append(h('div', { class: 'section' }, h('h2', null, 'Obtenir un Client ID (une seule fois)'),
+      h('ol', { class: 'small' },
+        h('li', null, 'Va sur ', h('a', { href: 'https://yoto.dev', target: '_blank', rel: 'noopener' }, 'yoto.dev'), ' et connecte-toi avec ton compte Yoto.'),
+        h('li', null, 'Dans le tableau de bord développeur, crée une application de type ', h('b', null, 'Public'), '.'),
+        h('li', null, 'Coche les autorisations : contenus, bibliothèque, lecteurs (lecture et contrôle).'),
+        h('li', null, 'Ajoute cette adresse comme adresse de retour (Callback URL) :',
+          h('div', { class: 'row', style: { margin: '6px 0' } }, h('code', { style: { wordBreak: 'break-all', flex: 1 } }, uri),
+            h('button', { class: 'btn small', onclick: () => navigator.clipboard.writeText(uri).then(() => toast('Copié ✓')) }, 'Copier'))),
+        h('li', null, 'Copie le Client ID et colle-le ci-dessus.'))));
+  } else {
+    const dev = h('div', { class: 'section' }, h('h2', null, 'Mes lecteurs Yoto'));
+    const drawDev = () => {
+      dev.replaceChildren(h('h2', null, 'Mes lecteurs Yoto'));
+      if (!S.devices.length) dev.append(h('p', { class: 'muted small' }, 'Aucun lecteur trouvé.'));
+      S.devices.forEach(d => dev.append(h('div', { class: 'row', style: { padding: '8px 0', borderBottom: '1px solid var(--line)' }, onclick: () => deviceRemote(d) },
+        h('span', null, '🔊'), h('span', { class: 'spacer' }, d.name), h('span', { class: 'small', style: { color: d.online ? 'var(--ok)' : 'var(--muted)' } }, d.online ? 'en ligne' : 'hors ligne'), h('span', { class: 'muted' }, '›'))));
+      dev.append(h('button', { class: 'btn small', style: { marginTop: '8px' }, onclick: async () => { await loadDevices(); drawDev(); } }, '↻ Actualiser'));
+    };
+    drawDev();
+    if (!S.devices.length) loadDevices().then(drawDev);
+    main.append(dev);
+  }
+
+  main.append(h('div', { class: 'section' }, h('h2', null, 'Données sur ce téléphone'),
+    h('p', { class: 'small' }, `${Object.keys(LOCAL.nfcLinks).length} adresse(s) de carte · ${LOCAL.allTags.length} étiquette(s)`),
+    h('button', { class: 'btn danger', onclick: async () => {
+      if (!await confirmBox('Effacer les brouillons, étiquettes, images de dos et adresses de cartes enregistrées sur ce téléphone ?', 'Effacer')) return;
+      LOCAL.tags = {}; LOCAL.nfcLinks = {}; LOCAL.hidden.clear(); LOCAL.backs = {}; LOCAL.save();
+      await idb.clear('drafts'); await idb.clear('blobs');
+      toast('Données locales effacées'); render();
+    } }, 'Effacer les données locales')));
+  main.append(h('p', { class: 'small muted center' }, 'Mon Studio — application personnelle, non affiliée à Yoto Ltd. Utilise l’API publique Yoto.'));
+}
+
+function deviceRemote(d) {
+  const s = sheet(d.name);
+  const send = (cmd, body) => API.deviceCommand(d.deviceId, cmd, body).then(() => toast('Envoyé ✓')).catch(showError);
+  const vol = h('input', { type: 'range', min: 0, max: 100, step: 1, value: 30, style: { width: '100%' } });
+  vol.addEventListener('change', () => send('volume/set', { volume: Number(vol.value) }));
+  s.body.append(
+    h('p', { class: 'small muted' }, d.online ? 'En ligne' : 'Hors ligne'),
+    h('div', { class: 'row', style: { justifyContent: 'center', gap: '12px' } },
+      h('button', { class: 'btn', onclick: () => send('card/pause', {}) }, '⏸ Pause'),
+      h('button', { class: 'btn', onclick: () => send('card/resume', {}) }, '▶ Reprendre'),
+      h('button', { class: 'btn', onclick: () => send('card/stop', {}) }, '⏹ Stop')),
+    h('label', { class: 'lbl' }, 'Volume'), vol);
+  const l = h('div', { class: 'list' });
+  S.playlists.forEach(p => l.append(h('div', { class: 'item', onclick: () => API.startCard(d.deviceId, p.cardId).then(() => toast('Lancé ✓')).catch(showError) },
+    coverEl(p.cover, p.title), h('div', { class: 't' }, h('b', null, p.title)), h('span', null, '▶'))));
+  s.body.append(h('div', { class: 'section' }, h('h2', null, 'Lancer une playlist'), l));
+}
+
+// =========================================================
+// Démarrage
+// =========================================================
+async function boot() {
+  PLAYER.init();
+  window.addEventListener('hashchange', render);
+  try {
+    if (await AUTH.handleCallback()) toast('Connecté à Yoto ✓');
+  } catch (e) { showError(e); }
+  if (!location.hash) location.replace('#/' + (AUTH.loggedIn ? 'library' : 'settings'));
+  render();
+}
+boot();
+
+</script>
+</body>
+</html>
