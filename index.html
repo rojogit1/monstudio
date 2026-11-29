@@ -307,7 +307,7 @@ async function blobURL(k) {
 
 // ---------- Authentification Yoto (OAuth 2 + PKCE) ----------
 const AUTH = {
-  scopes: 'openid profile offline_access user:content:manage user:icons:manage family:library:view family:devices:view family:devices:control',
+  scopes: 'offline_access user:content:manage user:icons:manage family:library:view family:devices:view family:devices:control',
   get redirectURI() { return location.origin + location.pathname; },
   get clientId() { return store.get('clientId', ''); },
   set clientId(v) { store.set('clientId', (v || '').trim()); },
@@ -1147,7 +1147,9 @@ function parseYotoURL(s) {
 }
 function nfcError(e) {
   if (e.name === 'AbortError') { const a = new Error('annulé'); a.cancelled = true; return a; }
-  if (e.name === 'NotAllowedError') return new Error("Autorise le NFC pour ce site (cadenas de la barre d'adresse › Autorisations) et vérifie que le NFC du téléphone est activé.");
+  if (e.name === 'NotAllowedError') return new Error("Chrome n'a pas l'autorisation NFC pour ce site. Touche le cadenas (ou ⓘ) à gauche de l'adresse › Autorisations › NFC › Autoriser, puis recharge la page.");
+  if (e.name === 'NotReadableError') return new Error("Le NFC du téléphone est désactivé. Active-le dans Paramètres Android › Connexions (ou Appareils connectés) › NFC, puis réessaie.");
+  if (e.name === 'InvalidStateError') return new Error("Garde Chrome au premier plan, puis réessaie.");
   if (e.name === 'NotSupportedError') return new Error("Ce téléphone ou ce navigateur ne gère pas le NFC. Utilise Chrome sur Android.");
   if (e.name === 'NetworkError') return new Error('Carte retirée trop tôt ou non compatible. Réessaie en la laissant immobile.');
   return e;
@@ -1156,9 +1158,15 @@ function nfcError(e) {
 /** Fenêtre « approche la carte » pendant une opération NFC. */
 function nfcPrompt(text) {
   const s = sheet('Carte NFC', { onClose: () => NFC.cancel() });
-  s.body.append(h('div', { class: 'empty' }, h('div', { class: 'big' }, '📶'), h('p', null, text),
-    h('p', { class: 'small muted' }, 'Pose la carte au dos du téléphone, près de l’appareil photo, et ne bouge plus.')));
-  return { close: () => { if (document.body.contains(s.el)) s.el.parentElement.remove(); } };
+  const big = h('div', { class: 'big' }, '📶'), msg = h('p', null, text);
+  const hint = h('p', { class: 'small muted' }, 'Pose la carte au dos du téléphone, près de l’appareil photo, et ne bouge plus.');
+  s.body.append(h('div', { class: 'empty' }, big, msg, hint));
+  return {
+    close: () => { if (document.body.contains(s.el)) s.el.parentElement.remove(); },
+    /** Affiche l'erreur dans la fenêtre au lieu de la fermer. */
+    fail: m => { big.textContent = '⚠️'; msg.textContent = m; msg.style.color = 'var(--danger)'; hint.textContent = 'Touche « Fermer » puis réessaie.'; },
+    done: m => { big.textContent = '✅'; msg.textContent = m; hint.textContent = ''; setTimeout(() => { if (document.body.contains(s.el)) s.el.parentElement.remove(); }, 1500); }
+  };
 }
 
 async function writeCardFlow(p, overwrite = false) {
@@ -1168,16 +1176,15 @@ async function writeCardFlow(p, overwrite = false) {
   const pr = nfcPrompt(`Approche une carte vierge pour y écrire « ${p.title} ».`);
   try {
     await NFC.write(link, overwrite);
-    pr.close();
-    toast('Carte écrite ✓');
+    pr.done('Carte écrite ✓');
   } catch (e) {
-    pr.close();
     if (e.cancelled) return;
     if (e.occupied) {
+      pr.close();
       if (await confirmBox('Cette carte contient déjà quelque chose. La remplacer par « ' + p.title + ' » ?', 'Remplacer')) writeCardFlow(p, true);
       return;
     }
-    showError(e);
+    pr.fail(e.message || String(e));
   }
 }
 
@@ -1204,7 +1211,7 @@ async function scanAndSave() {
   const pr = nfcPrompt('Approche une carte Yoto.');
   try {
     const r = await NFC.read();
-    pr.close();
+    pr.done('Carte lue ✓');
     if (r.cardId) {
       const p = playlistById(r.cardId);
       if (!p) return { msg: 'Cette carte n’est pas une de tes playlists « Make Your Own ». Seules tes propres playlists peuvent être copiées.' };
@@ -1213,7 +1220,7 @@ async function scanAndSave() {
     }
     if (r.other) return { msg: 'Pas une carte Yoto : ' + r.other };
     return { msg: 'Carte vierge.' };
-  } catch (e) { pr.close(); if (!e.cancelled) showError(e); return null; }
+  } catch (e) { if (!e.cancelled) pr.fail(e.message || String(e)); return null; }
 }
 
 // ---------- Onglet Cartes ----------
