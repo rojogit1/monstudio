@@ -1195,32 +1195,44 @@ function linkHelp(p) {
     h('p', null, 'Une carte Yoto contient une adresse signée par Yoto (yoto.io/…). Seule l’app Yoto officielle sait la créer. Il faut donc relier ', h('b', null, 'une fois'), ' cette playlist à une carte MYO dans l’app Yoto, puis la scanner ici. Ensuite tu pourras la recopier sur autant de cartes vierges que tu veux.'),
     h('ol', null,
       h('li', null, `Dans l’app Yoto : « ${p.title} » › ⋯ › Relier à une carte, avec ta carte « passeur ».`),
-      h('li', null, 'Reviens ici et scanne la carte passeur.'),
-      h('li', null, 'Touche ensuite 📶 sur la playlist et approche une carte vierge.')),
+      h('li', null, 'Touche le bouton ci-dessous et approche cette carte passeur.'),
+      h('li', null, 'L’app te demande ensuite la carte vierge : approche-la, c’est écrit.')),
     h('button', { class: 'btn primary', style: { width: '100%' }, onclick: async () => {
       const r = await scanAndSave();
       if (!r) return;
-      status.textContent = r.cardId === p.cardId ? 'Adresse enregistrée ✓ Tu peux maintenant écrire des cartes vierges.' : r.msg;
+      if (r.cardId === p.cardId) {
+        // adresse trouvée : on enchaîne directement sur l'écriture de la carte vierge
+        s.close();
+        setTimeout(() => writeCardFlow(p), 1700);
+        return;
+      }
+      status.textContent = r.cardId ? r.msg + ` Ce n’est pas « ${p.title} » : relie cette playlist dans l’app Yoto puis rescanne.` : r.msg;
     } }, '📶 Scanner la carte passeur'),
     status);
 }
 
-/** Lit une carte et enregistre son adresse si c'est une de mes playlists. */
+/** Lit une carte et enregistre son adresse si c'est une de mes playlists. Le résultat s'affiche dans la fenêtre. */
 async function scanAndSave() {
   if (!NFC.supported) { toast('Le NFC web ne marche que dans Chrome sur Android.'); return null; }
   if (!S.loadedOnce) { busy('Chargement de tes playlists…'); await refreshLibrary(); busy(); }
-  const pr = nfcPrompt('Approche une carte Yoto.');
+  const pr = nfcPrompt('Approche la carte déjà reliée dans l’app Yoto (carte « passeur »).');
   try {
     const r = await NFC.read();
-    pr.done('Carte lue ✓');
     if (r.cardId) {
       const p = playlistById(r.cardId);
-      if (!p) return { msg: `Cette carte (${r.cardId}) ne correspond à aucune de tes ${S.playlists.length} playlists « Make Your Own ». Seules tes propres playlists peuvent être copiées. Adresse lue : ${r.url}` };
+      if (!p) {
+        const msg = `Cette carte (${r.cardId}) ne correspond à aucune de tes ${S.playlists.length} playlists « Make Your Own ». Seules tes propres playlists peuvent être copiées. Adresse lue : ${r.url}`;
+        pr.fail(msg); return { msg };
+      }
       LOCAL.nfcLinks[r.cardId] = r.url; LOCAL.save();
-      return { cardId: r.cardId, msg: `« ${p.title} » : adresse enregistrée ✓` };
+      const msg = `« ${p.title} » : adresse enregistrée ✓`;
+      pr.done(msg);
+      return { cardId: r.cardId, msg };
     }
-    if (r.other) return { msg: 'Pas une carte Yoto : ' + r.other };
-    return { msg: 'Carte vierge.' };
+    const msg = r.other ? 'Ce n’est pas une carte Yoto. Contenu lu : ' + r.other
+      : 'Cette carte est vierge : il n’y a rien à lire. Approche d’abord une carte déjà reliée à ta playlist dans l’app Yoto.';
+    pr.fail(msg);
+    return { msg };
   } catch (e) { if (!e.cancelled) pr.fail(e.message || String(e)); return null; }
 }
 
