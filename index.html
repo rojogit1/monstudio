@@ -756,6 +756,8 @@ if (typeof module !== 'undefined') module.exports = { readZip, encodeGIF, buildB
    Mon Studio (web) — écrans
    ========================================================= */
 
+const APP_VERSION = 'v1.6';
+
 // ---------- État ----------
 const S = {
   playlists: [], groups: [], devices: [], loading: false, loadedOnce: false,
@@ -907,7 +909,7 @@ function renderLibrary(root) {
         c.addEventListener('click', () => go('#/edit/' + encodeURIComponent(p.cardId)));
         c.append(h('div', { class: 'acts' },
           h('button', { class: 'round', 'aria-label': 'Lire', onclick: e => { e.stopPropagation(); playChooser(p); } }, '▶'),
-          h('button', { class: 'round', 'aria-label': 'NFC', onclick: e => { e.stopPropagation(); writeCardFlow(p); } }, '📶')));
+          h('button', { class: 'round', 'aria-label': 'NFC', onclick: e => { e.stopPropagation(); cardMenu(p); } }, '📶')));
         c.title = p.title;
         g.append(c);
       });
@@ -920,7 +922,7 @@ function renderLibrary(root) {
           coverEl(p.cover, p.title),
           h('div', { class: 't', onclick: () => go('#/edit/' + encodeURIComponent(p.cardId)) }, h('b', null, p.title), h('span', { class: 'small muted' }, meta)),
           h('button', { class: 'round', onclick: () => playChooser(p) }, '▶'),
-          h('button', { class: 'round', onclick: () => writeCardFlow(p) }, '📶')));
+          h('button', { class: 'round', onclick: () => cardMenu(p) }, '📶')));
       });
       box.append(l);
     }
@@ -1188,6 +1190,52 @@ async function writeCardFlow(p, overwrite = false) {
   }
 }
 
+/** Menu du bouton 📶 : mettre l'histoire sur une carte Yoto, ou copier sur une carte vierge. */
+function cardMenu(p) {
+  const s = sheet(p.title);
+  s.body.append(
+    h('button', { class: 'btn primary', style: { width: '100%' }, onclick: () => { s.close(); putStoryOnCard(p); } }, '🎴 Mettre cette histoire sur une carte Yoto'),
+    h('p', { class: 'small muted' }, 'Pour une carte Yoto « Make Your Own » déjà utilisée : elle jouera désormais cette histoire.'),
+    h('button', { class: 'btn', style: { width: '100%', marginTop: '6px' }, onclick: () => { s.close(); writeCardFlow(p); } }, '📶 Copier sur une carte vierge'),
+    h('p', { class: 'small muted' }, 'Pour une carte NFC neuve : demande une fois une carte déjà reliée à cette histoire.'));
+}
+
+/** Lit une carte MYO et remplace son contenu par celui de l'histoire choisie. */
+async function putStoryOnCard(p) {
+  if (!NFC.supported) { toast('Le NFC web ne marche que dans Chrome sur Android.'); return; }
+  if (!S.loadedOnce) { busy('Chargement de tes playlists…'); await refreshLibrary(); busy(); }
+  const pr = nfcPrompt(`Approche la carte Yoto qui doit jouer « ${p.title} ».`);
+  let r;
+  try { r = await NFC.read(); }
+  catch (e) { if (!e.cancelled) pr.fail(e.message || String(e)); return; }
+  if (!r.cardId) {
+    pr.fail(r.other ? 'Ce n’est pas une carte Yoto. Contenu lu : ' + r.other
+      : 'Cette carte est vierge. Une carte neuve doit être reliée une première fois dans l’app Yoto (à n’importe quelle histoire), ou utilise « Copier sur une carte vierge ».');
+    return;
+  }
+  if (r.cardId === p.cardId) { pr.done(`Cette carte joue déjà « ${p.title} » ✓`); return; }
+  const target = playlistById(r.cardId);
+  if (!target) { pr.fail('Cette carte n’est pas une de tes cartes « Make Your Own » (carte achetée, ou reliée à un autre compte). On ne peut changer que tes propres cartes MYO.'); return; }
+  pr.close();
+  LOCAL.nfcLinks[r.cardId] = r.url; LOCAL.save();
+  const ok = await confirmBox(`Cette carte joue actuellement « ${target.title} ». Elle va jouer « ${p.title} ».\n\nLe contenu de « ${target.title} » sera remplacé par une copie de « ${p.title} ». La playlist « ${p.title} » reste intacte.`, 'Mettre sur la carte', false);
+  if (!ok) return;
+  busy('Mise à jour de la carte…');
+  try {
+    const src = await API.content(p.cardId);
+    await API.saveContent({ cardId: target.cardId, title: src.title, content: src.content, metadata: src.metadata });
+    if (LOCAL.tags[p.cardId]) { LOCAL.tags[target.cardId] = [...LOCAL.tags[p.cardId]]; LOCAL.save(); }
+    await idb.del('drafts', target.cardId);
+    await refreshLibrary();
+    busy();
+    const s = sheet('C’est fait ✓');
+    s.body.append(h('div', { class: 'empty' }, h('div', { class: 'big' }, '🎴'),
+      h('p', null, `La carte joue maintenant « ${p.title} ».`),
+      h('p', { class: 'small muted' }, 'Insère-la dans le lecteur Yoto (connecté au Wi-Fi) : il télécharge la nouvelle histoire au premier passage. Si l’ancienne histoire démarre, retire la carte et remets-la après quelques secondes.')));
+    if ((location.hash || '').startsWith('#/library')) render();
+  } catch (e) { busy(); showError(e); }
+}
+
 function linkHelp(p) {
   const s = sheet('Relier la playlist');
   const status = h('p', { class: 'small' });
@@ -1238,7 +1286,7 @@ async function scanAndSave() {
 
 // ---------- Onglet Cartes ----------
 function renderCards(root) {
-  root.append(header('Cartes NFC'));
+  root.append(header('Cartes NFC', { right: h('span', { class: 'small muted' }, APP_VERSION) }));
   const main = h('main');
   root.append(main);
   if (!NFC.supported) main.append(h('div', { class: 'section' }, h('p', { style: { color: 'var(--danger)' } },
@@ -1469,7 +1517,8 @@ async function renderEditor(root, cardId) {
   main.append(draftNote);
   const acts = h('div', { class: 'section' }, h('h2', null, 'Actions'), h('div', { class: 'row wrap' },
     cardId ? h('button', { class: 'btn', onclick: () => playChooser(playlistById(cardId) || { cardId, title: d.title }) }, '▶ Lire') : null,
-    cardId ? h('button', { class: 'btn', onclick: () => writeCardFlow(playlistById(cardId) || { cardId, title: d.title }) }, '📶 Écrire une carte') : null,
+    cardId ? h('button', { class: 'btn primary', onclick: () => putStoryOnCard(playlistById(cardId) || { cardId, title: d.title }) }, '🎴 Mettre sur une carte Yoto') : null,
+    cardId ? h('button', { class: 'btn', onclick: () => writeCardFlow(playlistById(cardId) || { cardId, title: d.title }) }, '📶 Copier sur carte vierge') : null,
     h('button', { class: 'btn', onclick: printSheet }, '🖨 Imprimer'),
     dirty || saved ? h('button', { class: 'btn', onclick: async () => {
       if (!await confirmBox('Annuler toutes les modifications non enregistrées ?', 'Annuler les modifications')) return;
@@ -1883,7 +1932,7 @@ function renderSettings(root) {
       await idb.clear('drafts'); await idb.clear('blobs');
       toast('Données locales effacées'); render();
     } }, 'Effacer les données locales')));
-  main.append(h('p', { class: 'small muted center' }, 'Mon Studio — application personnelle, non affiliée à Yoto Ltd. Utilise l’API publique Yoto.'));
+  main.append(h('p', { class: 'small muted center' }, 'Mon Studio ' + APP_VERSION + ' — application personnelle, non affiliée à Yoto Ltd. Utilise l’API publique Yoto.'));
 }
 
 function deviceRemote(d) {
