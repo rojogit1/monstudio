@@ -307,7 +307,7 @@ async function blobURL(k) {
 
 // ---------- Authentification Yoto (OAuth 2 + PKCE) ----------
 const AUTH = {
-  scopes: 'openid profile offline_access user:content:manage family:library:view family:devices:view family:devices:control',
+  scopes: 'openid profile offline_access user:content:manage user:icons:manage family:library:view family:devices:view family:devices:control',
   get redirectURI() { return location.origin + location.pathname; },
   get clientId() { return store.get('clientId', ''); },
   set clientId(v) { store.set('clientId', (v || '').trim()); },
